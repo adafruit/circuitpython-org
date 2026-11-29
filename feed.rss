@@ -4,9 +4,281 @@
     <title>CircuitPython.org Boards</title>
 <link>https://circuitpython.org/</link>
 <description>A list of CircuitPython and Blinka supported boards</description>
-<lastBuildDate>Sun, 29 Nov 2026 05:05:23 -0500</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 18:22:36 -0500</lastBuildDate>
 
 <item>
+    <title>Unexpected Maker TinyS3[D]</title>
+    <link>https://circuitpython.org/board/unexpectedmaker_tinys3d/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/unexpectedmaker_tinys3d.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/unexpectedmaker_tinys3d.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/unexpectedmaker_tinys3d.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Unexpected Maker</p> <p>TinyS3[D] is the TinyS3 you know, re-designed with the Series[D] upgrades: an onboard antenna and a u.FL connector on the same board, switchable from your code, an I²C fuel gauge for accurate battery monitoring &amp; a new ultra low power 1010 NeoPixel RGB LED. It keeps its TinyPICO-compatible footprint.</p>
+
+<p><strong>Features &amp; Specifications</strong></p>
+<ul>
+  <li>ESP32-S3FN8 Dual 32bit Xtensa LX7 cores @ up to 240Mhz</li>
+  <li>RISC-V Ultra Low Power Co-processor</li>
+  <li>2.4GHz Wifi 4 - 802.11b/g/n</li>
+  <li>Bluetooth 5, BLE + Mesh</li>
+  <li>8MB QSPI Flash</li>
+  <li>8MB QSPI PSRAM</li>
+  <li><strong>3D high-gain onboard antenna and u.FL connector, switchable in software</strong></li>
+  <li><strong>I²C battery fuel gauge</strong></li>
+  <li>700mA 3.3V LDO Regulator</li>
+  <li>Ultra low power RGB NeoPixel LED</li>
+  <li><strong>ULTRA LOW Deep Sleep Current</strong></li>
+  <li>USB-C Connector with back-feed protection</li>
+  <li>Native USB + USB Serial JTAG</li>
+  <li>LiPo Battery Charging</li>
+  <li>JST PH connector pads on the back</li>
+  <li>5V Sense Pins</li>
+  <li>17 GPIO</li>
+  <li>Only 36.3 x 17.8mm in size</li>
+  <li>Compatible with TinyPICO &amp; TinyS2</li>
+</ul>
+
+<p>You can find out more about the TinyS3[D] at <a href="https://unexpectedmaker.com/tinys3d">unexpectedmaker.com/tinys3d</a></p>
+
+<h2 id="purchase">Purchase</h2>
+<ul>
+  <li><a href="https://unexpectedmaker.com/tinys3d">Unexpected Maker</a></li>
+  <li><a href="https://www.adafruit.com/product/6401">Adafruit</a></li>
+  <li><a href="https://mouser.com/en/ProductDetail/Unexpected-Maker/TS3D-01?qs=CoAU%2FpHVZXy%252BFphyl8iWnQ%3D%3D">Mouser</a></li>
+  <li><a href="https://shop.pimoroni.com/en-au/products/tinys3-esp32-s3">Pimoroni</a></li>
+  <li><a href="https://www.tinytronics.nl/nl/development-boards/microcontroller-boards/met-wi-fi/unexpected-maker-tinys3[d]-esp32-s3-development-board">Tinytronics</a></li>
+  <li><a href="https://chipdepot.ch/shop/unexpected-maker-tinys3d/">Chip Depot</a></li>
+  <li><a href="https://core-electronics.com.au/unexpected-maker-tinys3-d-esp32-s3-development-board.html">Core Electronics</a></li>
+</ul>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/unexpectedmaker_tinys3d/</guid>
+  </item><item>
+    <title>Unexpected Maker TinyPICO[D]</title>
+    <link>https://circuitpython.org/board/unexpectedmaker_tinypicod/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/unexpectedmaker_tinypicod.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/unexpectedmaker_tinypicod.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/unexpectedmaker_tinypicod.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Unexpected Maker</p> <p>TinyPICO[D] is the TinyPICO you know, re-designed with the Series[D] upgrades: an onboard antenna and a u.FL connector on the same board, switchable from your code, an I²C fuel gauge for accurate battery monitoring &amp; a new ultra low power 1010 NeoPixel RGB LED. It keeps the original TinyPICO footprint.</p>
+
+<p>TinyPICO[D] uses the CH9102F USB to serial chip instead of the CP2104. If you are using Windows or macOS, you will need to install the driver to be able to access the TinyPICO[D] via USB.</p>
+
+<p><strong>Features &amp; Specifications</strong></p>
+<ul>
+  <li>ESP32-PICO-D4 Dual 32bit Xtensa LX6 cores @ up to 240Mhz</li>
+  <li>Ultra Low Power Co-processor</li>
+  <li>2.4GHz Wifi 4 - 802.11b/g/n</li>
+  <li>Bluetooth Classic + BLE 4.2</li>
+  <li>4MB QSPI Flash</li>
+  <li>4MB QSPI PSRAM</li>
+  <li><strong>3D high-gain onboard antenna and u.FL connector, switchable in software</strong></li>
+  <li><strong>I²C battery fuel gauge</strong></li>
+  <li>700mA 3.3V LDO Regulator</li>
+  <li>Ultra low power RGB NeoPixel LED</li>
+  <li><strong>ULTRA LOW Deep Sleep Current</strong></li>
+  <li>USB-C Connector</li>
+  <li>LiPo Battery Charging</li>
+  <li>JST PH connector pads on the back</li>
+  <li>5V Sense Pins</li>
+  <li>14 GPIO</li>
+  <li>Only 36.3 x 17.8mm in size</li>
+</ul>
+
+<p>You can find out more about the TinyPICO[D] at <a href="https://unexpectedmaker.com/tinypicod">unexpectedmaker.com/tinypicod</a></p>
+
+<p>Getting the firmware onto the ESP32 based board is different to other CircuitPython supporting chips.
+You can find out more about how at <a href="https://learn.adafruit.com/circuitpython-with-esp32-quick-start">CircuitPython with ESP32 quick start</a></p>
+
+<h2 id="purchase">Purchase</h2>
+<ul>
+  <li><a href="https://unexpectedmaker.com/tinypicod">Unexpected Maker</a></li>
+  <li><a href="https://shop.pimoroni.com/en-au/products/tinypicod-esp32-dev-board-with-dual-antenna">Pimoroni</a></li>
+</ul>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/unexpectedmaker_tinypicod/</guid>
+  </item><item>
+    <title>Unexpected Maker TinyC6[D]</title>
+    <link>https://circuitpython.org/board/unexpectedmaker_tinyc6d/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/unexpectedmaker_tinyc6d.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/unexpectedmaker_tinyc6d.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/unexpectedmaker_tinyc6d.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Unexpected Maker</p> <p>TinyC6[D] is the TinyC6 you know, re-designed with the Series[D] upgrades: an onboard antenna and a u.FL connector on the same board, switchable from your code, an I²C fuel gauge for accurate battery monitoring &amp; a new ultra low power 1010 NeoPixel RGB LED. It keeps its TinyPICO-compatible footprint.</p>
+
+<p><strong>Features &amp; Specifications</strong></p>
+<ul>
+  <li>ESP32-C6 32bit RISC-V High Performance core @ up to 160Mhz</li>
+  <li>32bit RISC-V Low Power core @ up to 20Mhz</li>
+  <li>2.4GHz Wifi 6 - 802.11ax</li>
+  <li>BLE 5.3 + Mesh</li>
+  <li>Zigbee and Thread (802.15.4)</li>
+  <li>8MB QSPI Flash</li>
+  <li><strong>3D high-gain onboard antenna and u.FL connector, switchable in software</strong></li>
+  <li><strong>I²C battery fuel gauge</strong></li>
+  <li>700mA 3.3V LDO Regulator</li>
+  <li>Ultra low power RGB NeoPixel LED</li>
+  <li><strong>ULTRA LOW Deep Sleep Current</strong></li>
+  <li>USB-C Connector with back-feed protection</li>
+  <li>UART + USB Serial JTAG</li>
+  <li>LiPo Battery Charging</li>
+  <li>JST PH connector pads on the back</li>
+  <li>VBAT voltage check and 5V presence detection</li>
+  <li>17 GPIO</li>
+  <li>Only 36.3 x 17.8mm in size</li>
+  <li>Compatible with TinyPICO, TinyS2 &amp; TinyS3</li>
+</ul>
+
+<p>You can find out more about the TinyC6[D] at <a href="https://unexpectedmaker.com/tinyc6d">unexpectedmaker.com/tinyc6d</a></p>
+
+<h2 id="purchase">Purchase</h2>
+<ul>
+  <li><a href="https://unexpectedmaker.com/tinyc6d">Unexpected Maker</a></li>
+  <li><a href="https://shop.pimoroni.com/en-au/products/tinyc6-esp32-c6?variant=55640963645819">Pimoroni</a></li>
+</ul>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/unexpectedmaker_tinyc6d/</guid>
+  </item><item>
+    <title>Unexpected Maker ProS3[D]</title>
+    <link>https://circuitpython.org/board/unexpectedmaker_pros3d/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/unexpectedmaker_pros3d.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/unexpectedmaker_pros3d.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/unexpectedmaker_pros3d.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Unexpected Maker</p> <p>ProS3[D] is the ProS3 you know, re-designed with the Series[D] upgrades: an onboard antenna and a u.FL connector on the same board, switchable from your code, an I²C fuel gauge for accurate battery monitoring &amp; a new ultra low power 1010 NeoPixel RGB LED. It keeps its USB ESD protection, castellated edges, 16MB of flash and 8MB of PSRAM.</p>
+
+<p><strong>Features &amp; Specifications</strong></p>
+<ul>
+  <li>ESP32-S3 Dual 32bit Xtensa LX7 cores @ up to 240Mhz</li>
+  <li>RISC-V Ultra Low Power Co-processor</li>
+  <li>2.4GHz Wifi 4 - 802.11b/g/n</li>
+  <li>Bluetooth 5, BLE + Mesh</li>
+  <li>16MB QSPI Flash</li>
+  <li>8MB QSPI PSRAM</li>
+  <li><strong>3D high-gain onboard antenna and u.FL connector, switchable in software</strong></li>
+  <li><strong>I²C battery fuel gauge</strong></li>
+  <li>2x 700mA 3.3V LDO Regulators</li>
+  <li>Ultra low power RGB NeoPixel LED</li>
+  <li><strong>ULTRA LOW Deep Sleep Current</strong></li>
+  <li>USB-C Connector with back-feed protection</li>
+  <li><strong>USB ESD protection</strong></li>
+  <li>Native USB + USB Serial JTAG</li>
+  <li><strong>JTAG pins on the header</strong></li>
+  <li>LiPo Battery Charging + MicroBlade connector</li>
+  <li>5V presence detection</li>
+  <li>27 GPIO including castellated headers</li>
+  <li>STEMMA QT connector powered by LDO1</li>
+  <li>Compatible with TinyPICO, TinyS2 &amp; TinyS3</li>
+  <li>55 x 17.8mm in size</li>
+</ul>
+
+<p>You can find out more about the ProS3[D] at <a href="https://unexpectedmaker.com/pros3d">unexpectedmaker.com/pros3d</a></p>
+
+<h2 id="purchase">Purchase</h2>
+<ul>
+  <li><a href="https://unexpectedmaker.com/pros3d">Unexpected Maker</a></li>
+  <li><a href="https://www.adafruit.com/product/6398">Adafruit</a></li>
+  <li><a href="https://www.mouser.com/en/ProductDetail/Unexpected-Maker/PS3D-01?qs=sGAEpiMZZMuqBwn8WqcFUjg%252BG1hlSMIPwNOFbkVs22Rwz%252BWnGDOy9Q%3D%3D">Mouser</a></li>
+  <li><a href="https://shop.pimoroni.com/en-au/products/pros3-esp32-s3">Pimoroni</a></li>
+  <li><a href="https://core-electronics.com.au/unexpected-maker-pros3-d-esp32-s3-development-board.html">Core Electronics</a></li>
+</ul>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/unexpectedmaker_pros3d/</guid>
+  </item><item>
+    <title>Unexpected Maker FeatherS3[D]</title>
+    <link>https://circuitpython.org/board/unexpectedmaker_feathers3d/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/unexpectedmaker_feathers3d.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/unexpectedmaker_feathers3d.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/unexpectedmaker_feathers3d.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Unexpected Maker</p> <p>FeatherS3[D] is the FeatherS3 you know, re-designed with the Series[D] upgrades: an onboard antenna and a u.FL connector on the same board, switchable from your code, an I²C fuel gauge for accurate battery monitoring &amp; a new ultra low power 1010 NeoPixel RGB LED. It keeps its 16MB of flash, 8MB of PSRAM, two STEMMA QT connectors and the Feather format.</p>
+
+<p><strong>Features &amp; Specifications</strong></p>
+<ul>
+  <li>ESP32-S3 Dual 32bit Xtensa LX7 cores @ up to 240Mhz</li>
+  <li>RISC-V Ultra Low Power Co-processor</li>
+  <li>2.4GHz Wifi 4 - 802.11b/g/n</li>
+  <li>Bluetooth 5, BLE + Mesh</li>
+  <li>16MB QSPI Flash</li>
+  <li>8MB QSPI PSRAM</li>
+  <li><strong>3D high-gain onboard antenna and u.FL connector, switchable in software</strong></li>
+  <li><strong>I²C battery fuel gauge</strong></li>
+  <li>2x 700mA 3.3V LDO Regulators</li>
+  <li>Ultra low power RGB NeoPixel LED</li>
+  <li><strong>ULTRA LOW Deep Sleep Current</strong></li>
+  <li>USB-C Connector with back-feed protection</li>
+  <li>Native USB + USB Serial JTAG</li>
+  <li>LiPo Battery Charging</li>
+  <li>VBAT voltage check and 5V presence detection</li>
+  <li>21 GPIO</li>
+  <li>2x STEMMA QT connectors</li>
+  <li>Feather Format compatibility</li>
+  <li>52.3 x 22.9mm in size</li>
+</ul>
+
+<p>You can find out more about the FeatherS3[D] at <a href="https://unexpectedmaker.com/feathers3d">unexpectedmaker.com/feathers3d</a></p>
+
+<h2 id="purchase">Purchase</h2>
+<ul>
+  <li><a href="https://unexpectedmaker.com/feathers3d">Unexpected Maker</a></li>
+  <li><a href="https://www.adafruit.com/product/6399">Adafruit</a></li>
+  <li><a href="https://www.mouser.com/en/ProductDetail/Unexpected-Maker/FS3D-01?qs=CoAU%2FpHVZXz03TzHsLNO9Q%3D%3D">Mouser</a></li>
+  <li><a href="https://shop.pimoroni.com/en-au/products/feathers3-esp32-s3">Pimoroni</a></li>
+  <li><a href="https://www.tinytronics.nl/nl/development-boards/microcontroller-boards/met-wi-fi/unexpected-maker-feathers3[d]-esp32-s3-development-board">Tinytronics</a></li>
+  <li><a href="https://core-electronics.com.au/unxpected-maker-feathers3-esp32-s3-development-board-d.html">Core Electronics</a></li>
+</ul>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/unexpectedmaker_feathers3d/</guid>
+  </item><item>
     <title>AtomS3R</title>
     <link>https://circuitpython.org/board/m5stack_atoms3r/</link>
     <description><![CDATA[  

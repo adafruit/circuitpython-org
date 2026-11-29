@@ -814,6 +814,18 @@
             }
         ]
     },
+    "unexpectedmaker_pros3d": {
+        "name": "Unexpected Maker ProS3[D]",
+        "chipfamily": "esp32s3",
+        "bootloader": "https://adafruit-circuit-python.s3.amazonaws.com/bootloaders/esp32/unexpectedmaker_pros3/tinyuf2-unexpectedmaker_pros3-0.35.0.zip",
+        "releases": [
+            {
+                "version": "11.0.0-beta.0",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/unexpectedmaker_pros3d/en_US/adafruit-circuitpython-unexpectedmaker_pros3d-en_US-11.0.0-beta.0.bin",
+                "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/unexpectedmaker_pros3d/en_US/adafruit-circuitpython-unexpectedmaker_pros3d-en_US-11.0.0-beta.0.uf2"
+            }
+        ]
+    },
     "espressif_esp32s3_devkitc_1_n16": {
         "name": "ESP32-S3-DevKitC-1-N16",
         "chipfamily": "esp32s3",
@@ -1044,6 +1056,16 @@
                 "version": "11.0.0-beta.0",
                 "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/espressif_esp32s2_devkitc_1_n4/en_US/adafruit-circuitpython-espressif_esp32s2_devkitc_1_n4-en_US-11.0.0-beta.0.bin",
                 "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/espressif_esp32s2_devkitc_1_n4/en_US/adafruit-circuitpython-espressif_esp32s2_devkitc_1_n4-en_US-11.0.0-beta.0.uf2"
+            }
+        ]
+    },
+    "unexpectedmaker_tinypicod": {
+        "name": "Unexpected Maker TinyPICO[D]",
+        "chipfamily": "esp32",
+        "releases": [
+            {
+                "version": "11.0.0-beta.0",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/unexpectedmaker_tinypicod/en_US/adafruit-circuitpython-unexpectedmaker_tinypicod-en_US-11.0.0-beta.0.bin"
             }
         ]
     },
@@ -2324,6 +2346,17 @@
             }
         ]
     },
+    "unexpectedmaker_tinyc6d": {
+        "name": "Unexpected Maker TinyC6[D]",
+        "chipfamily": "esp32c6",
+        "bootloader": null,
+        "releases": [
+            {
+                "version": "11.0.0-beta.0",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/unexpectedmaker_tinyc6d/en_US/adafruit-circuitpython-unexpectedmaker_tinyc6d-en_US-11.0.0-beta.0.bin"
+            }
+        ]
+    },
     "cezerio_dev_ESP32C6": {
         "name": "cezerio dev ESP32C6",
         "chipfamily": "esp32c6",
@@ -2545,6 +2578,18 @@
                 "version": "11.0.0-beta.0",
                 "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/waveshare_esp32_s3_geek/en_US/adafruit-circuitpython-waveshare_esp32_s3_geek-en_US-11.0.0-beta.0.bin",
                 "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/waveshare_esp32_s3_geek/en_US/adafruit-circuitpython-waveshare_esp32_s3_geek-en_US-11.0.0-beta.0.uf2"
+            }
+        ]
+    },
+    "unexpectedmaker_tinys3d": {
+        "name": "Unexpected Maker TinyS3[D]",
+        "chipfamily": "esp32s3",
+        "bootloader": "https://adafruit-circuit-python.s3.amazonaws.com/bootloaders/esp32/unexpectedmaker_tinys3/tinyuf2-unexpectedmaker_tinys3-0.35.0.zip",
+        "releases": [
+            {
+                "version": "11.0.0-beta.0",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/unexpectedmaker_tinys3d/en_US/adafruit-circuitpython-unexpectedmaker_tinys3d-en_US-11.0.0-beta.0.bin",
+                "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/unexpectedmaker_tinys3d/en_US/adafruit-circuitpython-unexpectedmaker_tinys3d-en_US-11.0.0-beta.0.uf2"
             }
         ]
     },
@@ -3747,6 +3792,18 @@
             {
                 "version": "11.0.0-beta.0",
                 "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/esp32-wrover-dev-cam/en_US/adafruit-circuitpython-esp32-wrover-dev-cam-en_US-11.0.0-beta.0.bin"
+            }
+        ]
+    },
+    "unexpectedmaker_feathers3d": {
+        "name": "Unexpected Maker FeatherS3[D]",
+        "chipfamily": "esp32s3",
+        "bootloader": "https://adafruit-circuit-python.s3.amazonaws.com/bootloaders/esp32/unexpectedmaker_feathers3/tinyuf2-unexpectedmaker_feathers3-0.35.0.zip",
+        "releases": [
+            {
+                "version": "11.0.0-beta.0",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/unexpectedmaker_feathers3d/en_US/adafruit-circuitpython-unexpectedmaker_feathers3d-en_US-11.0.0-beta.0.bin",
+                "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/unexpectedmaker_feathers3d/en_US/adafruit-circuitpython-unexpectedmaker_feathers3d-en_US-11.0.0-beta.0.uf2"
             }
         ]
     },
