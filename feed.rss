@@ -4,7 +4,7 @@
     <title>CircuitPython.org Boards</title>
 <link>https://circuitpython.org/</link>
 <description>A list of CircuitPython and Blinka supported boards</description>
-<lastBuildDate>Mon, 07 Dec 2026 05:06:38 -0500</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 10:16:44 -0500</lastBuildDate>
 
 <item>
     <title>Waveshare ESP32-S3-Touch-AMOLED-1.75C</title>
@@ -334,6 +334,51 @@ You can find out more about how at <a href="https://learn.adafruit.com/circuitpy
     
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <guid>https://circuitpython.org/board/unexpectedmaker_feathers3d/</guid>
+  </item><item>
+    <title>Microchip PyKit Explorer</title>
+    <link>https://circuitpython.org/board/microchip_pykit_explorer/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/microchip_pykit_explorer.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/microchip_pykit_explorer.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/microchip_pykit_explorer.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Microchip</p> <p>The Microchip PyKit Explorer is a CircuitPython development kit built in the shape of a 12-inch ruler, so it can stay on your desk instead of in a drawer. It pairs the CircuitPython PyKit development board, based on the 32-bit SAM E51 microcontroller, with the PyKit Ruler baseboard through a solderless, friction-fit header connection.</p>
+
+<p>The kit was designed for hands-on workshops at schools, universities and makerspaces, taking learners from blinking an LED all the way to building complete games. The back of the ruler doubles as a reference card, with a resistor color code chart, a decimal/binary/hexadecimal conversion table, and formulas for Ohm’s law, power, and series and parallel resistors and capacitors.</p>
+
+<ul>
+  <li>SAME51J20A Arm® Cortex®-M4F microcontroller</li>
+  <li>4 MB of flash for user programs and libraries</li>
+  <li>1.14” color TFT display</li>
+  <li>Class-D audio amplifier and 8 Ω speaker</li>
+  <li>Five NeoPixel RGB LEDs</li>
+  <li>9-DoF IMU for motion and magnetic field sensing</li>
+  <li>microSD card slot</li>
+  <li>CAN bus support</li>
+  <li>Microchip RNBD451 Bluetooth® Low Energy module</li>
+  <li>STEMMA QT/QWIIC connector for I²C breakout boards</li>
+  <li>USB-C connector</li>
+  <li>Full pinout printed on the front and back of the development board and on the back of the ruler</li>
+</ul>
+
+<p>The kit also includes BME680 (temperature, humidity, pressure and gas) and APDS-9999 (color, lux and proximity) sensor breakouts with a STEMMA QT cable.</p>
+
+<h2 id="learn-more">Learn More</h2>
+
+<ul>
+  <li><a href="https://www.microchip.com/en-us/about/media-center/blog/2026/pykit-explorer-circuitpython-development-kit">Microchip</a></li>
+</ul>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/microchip_pykit_explorer/</guid>
   </item><item>
     <title>AtomS3R</title>
     <link>https://circuitpython.org/board/m5stack_atoms3r/</link>

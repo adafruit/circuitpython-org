@@ -8193,24 +8193,28 @@
         "description": "<p>Meet the new <strong>BBC micro:bit v2</strong> - Upgraded with a powerful new processor that has tons more capability and also adds more sensing with a new speaker and microphone!</p><p>The latest micro:bit will fit right into your existing lessons and materials; all the existing <strong>MakeCode</strong> blocks and <strong>MicroPython</strong> code will work in the same way as they do on the original micro:bit. More features, including easy ways to take AI and ML into the classroom, will be released throughout 2021.</p><p>It’s the same size and shape as the original micro:bit so you can use the same accessories you already own.</p><p>Some new features of the board:</p><ul>  <li>A more powerful Nordic nRF52833 processor, lots more RAM and Flash so MicroPython works a lot better!</li>  <li>A MEMS microphone, can hear the world around it</li>  <li>A speaker, provide audio feedback, play tones</li>  <li>Capacitive touch sensor, the logo now acts as a button you can boop!</li>  <li>Power saving mode, double click the reset button to enter low power mode.</li></ul><h3 id=\"purchase\">Purchase</h3><ul>  <li><a href=\"https://www.adafruit.com/product/4781\">Adafruit</a></li></ul>"
     },
     {
-        "board_id": "microchip_curiosity_circuitpython",
-        "title": "SAM E51 Curiosity Nano Download",
-        "name": "SAM E51 Curiosity Nano",
+        "board_id": "microchip_pykit_explorer",
+        "title": "Microchip PyKit Explorer Download",
+        "name": "Microchip PyKit Explorer",
         "board_url": [
-            "https://www.microchip.com/en-us/development-tool/ev76s68a"
+            "https://www.microchip.com/en-us/about/media-center/blog/2026/pykit-explorer-circuitpython-development-kit"
         ],
-        "board_image": "microchip_curiosity_circuitpython.jpg",
-        "date_added": "2025-11-17",
+        "board_image": "microchip_pykit_explorer.jpg",
+        "date_added": "2026-11-25",
         "family": "same51",
-        "bootloader_id": "microchip_curiosity_circuitpython",
+        "bootloader_id": "microchip_pykit_explorer",
         "tags": [
         ],
         "features": [
-            "Castellated Pads",
-            "Breadboard-Friendly"
+            "Bluetooth/BTLE",
+            "Breadboard-Friendly",
+            "Display",
+            "Speaker",
+            "STEMMA QT/QWIIC",
+            "USB-C"
         ],
-        "url_path": "/board/microchip_curiosity_circuitpython/",
-        "description": "<p>The SAM E51 Curiosity Nano Evaluation Kit is a hardware platform to evaluate the SAME51J20A microcontroller (MCU). This board is supported by MPLAB Integrated tools development environment and MPLAB Harmony.</p><ul>  <li>ARM® Cortex®-M4 processor</li>  <li>One user LED (yellow)</li>  <li>One mechanical user switch</li>  <li>On-board debugger    <ul>      <li>Board identification in MPLAB X IDE</li>      <li>One power/status LED (green)</li>      <li>Programming and debugging</li>      <li>Virtual COM port (CDC)</li>      <li>One logic analyzer (DGI GPIO)</li>    </ul>  </li>  <li>USB powered</li>  <li>Adjustable target voltage    <ul>      <li>MIC5353 LDO regulator controlled by the on-board debugger</li>      <li>1.8-3.6v output voltage</li>      <li>500 mA maximum output current (limited by ambient temperature and output voltage)</li>    </ul>  </li></ul><h2 id=\"purchase\">Purchase</h2><ul>  <li><a href=\"https://www.microchip.com/en-us/development-tool/ev76s68a\">Microchip</a></li></ul>"
+        "url_path": "/board/microchip_pykit_explorer/",
+        "description": "<p>The Microchip PyKit Explorer is a CircuitPython development kit built in the shape of a 12-inch ruler, so it can stay on your desk instead of in a drawer. It pairs the CircuitPython PyKit development board, based on the 32-bit SAM E51 microcontroller, with the PyKit Ruler baseboard through a solderless, friction-fit header connection.</p><p>The kit was designed for hands-on workshops at schools, universities and makerspaces, taking learners from blinking an LED all the way to building complete games. The back of the ruler doubles as a reference card, with a resistor color code chart, a decimal/binary/hexadecimal conversion table, and formulas for Ohm’s law, power, and series and parallel resistors and capacitors.</p><ul>  <li>SAME51J20A Arm® Cortex®-M4F microcontroller</li>  <li>4 MB of flash for user programs and libraries</li>  <li>1.14” color TFT display</li>  <li>Class-D audio amplifier and 8 Ω speaker</li>  <li>Five NeoPixel RGB LEDs</li>  <li>9-DoF IMU for motion and magnetic field sensing</li>  <li>microSD card slot</li>  <li>CAN bus support</li>  <li>Microchip RNBD451 Bluetooth® Low Energy module</li>  <li>STEMMA QT/QWIIC connector for I²C breakout boards</li>  <li>USB-C connector</li>  <li>Full pinout printed on the front and back of the development board and on the back of the ruler</li></ul><p>The kit also includes BME680 (temperature, humidity, pressure and gas) and APDS-9999 (color, lux and proximity) sensor breakouts with a STEMMA QT cable.</p><h2 id=\"learn-more\">Learn More</h2><ul>  <li><a href=\"https://www.microchip.com/en-us/about/media-center/blog/2026/pykit-explorer-circuitpython-development-kit\">Microchip</a></li></ul>"
     },
     {
         "board_id": "microdev_micro_c3",
