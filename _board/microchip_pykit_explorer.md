@@ -1,12 +1,12 @@
 ---
 layout: download
-board_id: "microchip_curiosity_circuitpython"
+board_id: "microchip_pykit_explorer"
 title: "Microchip PyKit Explorer Download"
 name: "Microchip PyKit Explorer"
 manufacturer: "Microchip"
 board_url:
  - "https://www.microchip.com/en-us/about/media-center/blog/2026/pykit-explorer-circuitpython-development-kit"
-board_image: "microchip_curiosity_circuitpython.jpg"
+board_image: "microchip_pykit_explorer.jpg"
 date_added: 2026-11-25
 family: same51
 bootloader_id: microchip_pykit_explorer
