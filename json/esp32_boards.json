@@ -271,6 +271,18 @@
             }
         ]
     },
+    "adafruit_newxie_nine": {
+        "name": "Newxie Nine",
+        "chipfamily": "esp32s3",
+        "bootloader": "https://adafruit-circuit-python.s3.amazonaws.com/bootloaders/esp32/adafruit_newxie_nine/tinyuf2-adafruit_newxie_nine-0.35.0.zip",
+        "releases": [
+            {
+                "version": "11.0.0",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/adafruit_newxie_nine/en_US/adafruit-circuitpython-adafruit_newxie_nine-en_US-11.0.0.bin",
+                "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/adafruit_newxie_nine/en_US/adafruit-circuitpython-adafruit_newxie_nine-en_US-11.0.0.uf2"
+            }
+        ]
+    },
     "m5stack_cardputer": {
         "name": "M5Stack CardPuter - M5StampS3 powered mini computer",
         "chipfamily": "esp32s3",
