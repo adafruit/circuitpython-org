@@ -4,9 +4,60 @@
     <title>CircuitPython.org Boards</title>
 <link>https://circuitpython.org/</link>
 <description>A list of CircuitPython and Blinka supported boards</description>
-<lastBuildDate>Thu, 10 Dec 2026 05:06:32 -0500</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 17:35:25 -0500</lastBuildDate>
 
 <item>
+    <title>Generic ESP32C5 Mini</title>
+    <link>https://circuitpython.org/board/generic_esp32c5_mini/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/generic_esp32c5_mini.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/generic_esp32c5_mini.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/generic_esp32c5_mini.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Generic</p> <p>The Generic ESP32C5 Mini is a small board providing an inexpensive entry into 5GHz Wifi.  It has an onboard ceramic antenna usually selected by default and a solderable jumper to switch to the on board external antenna connector.  It does not have a RGB neopixel but does have a controllable blue LED (GPIO23).</p>
+
+<p>The board has 4 MB of flash and provides dual-band Wi-Fi 6, Bluetooth Low Energy, and an IEEE 802.15.4 radio for Thread and Zigbee development.  It includes USB-C connections for power, programming, and serial communication, plus BOOT and RESET buttons.  Like all C5 boards there is no CIRCUITPY drive or UF2 bootloader.</p>
+
+<h2 id="technical-details">Technical details</h2>
+
+<ul>
+  <li>Powered by a high-performance 32-bit RISC-V processor and a low-power 32-bit RISC-V processor, with a main frequency up to 2
+40MHz</li>
+  <li>Supports dual-band 2.4GHz / 5GHz Wi-Fi 6 (802.11 b/g/n) and Bluetooth 5 (LE)</li>
+  <li>Built-in 4MB Flash memory</li>
+  <li>384K SRAM</li>
+  <li>USB Type-C interface for power, programming, and debugging</li>
+</ul>
+
+<h2 id="purchase">Purchase</h2>
+
+<ul>
+  <li><a href="https://www.aliexpress.us/item/3256811970834555.html">Aliexpress</a></li>
+  <li><a href="https://www.amazon.com/dp/B0HC2SRRRV">Amazon</a></li>
+  <li><a href="https://www.diymalls.com/item/DIY0157">DiyMalls</a></li>
+  <li>When searching for this board look for “ESP32-C5_MINI_V1.0” on the back and usually a marking on the antenna of “NiceMCU”</li>
+</ul>
+
+<h2 id="getting-started">Getting Started</h2>
+
+<p>Since the ESP32C5 chip does not have support for native USB, you won’t see a CIRCUITPY drive appear when you plug it into your computer. <a href="https://learn.adafruit.com/circuitpython-with-esp32-quick-start/overview">Here is a complete guide</a> for getting Circuitpython installed onto an ESP32C5 device, and for enabling <a href="https://docs.circuitpython.org/en/latest/docs/workflows.html#web">Web Workflow</a> so you can load your Python code onto it.</p>
+
+<p>~
+** Special Note **</p>
+
+<p>All board documentation shows TX on pin 14 but it is actually on pin 11 like the other Espressif implementations.  Pin 14 is one of the USB pins.  The CircuitPython board definition correcly uses pin 11 for board.TX</p>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/generic_esp32c5_mini/</guid>
+  </item><item>
     <title>Newxie Nine</title>
     <link>https://circuitpython.org/board/adafruit_newxie_nine/</link>
     <description><![CDATA[  
