@@ -2882,6 +2882,18 @@
             }
         ]
     },
+    "hwdesigns_crescent_city": {
+        "name": "Crescent City Dev Board",
+        "chipfamily": "esp32s3",
+        "bootloader": "https://adafruit-circuit-python.s3.amazonaws.com/bootloaders/esp32/hwdesigns_crescent_city/tinyuf2-hwdesigns_crescent_city-0.35.0.zip",
+        "releases": [
+            {
+                "version": "11.0.0",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/hwdesigns_crescent_city/en_US/adafruit-circuitpython-hwdesigns_crescent_city-en_US-11.0.0.bin",
+                "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/hwdesigns_crescent_city/en_US/adafruit-circuitpython-hwdesigns_crescent_city-en_US-11.0.0.uf2"
+            }
+        ]
+    },
     "lilygo_tdisplay_s3": {
         "name": "T-Display S3",
         "chipfamily": "esp32s3",

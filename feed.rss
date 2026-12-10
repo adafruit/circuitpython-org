@@ -4,9 +4,49 @@
     <title>CircuitPython.org Boards</title>
 <link>https://circuitpython.org/</link>
 <description>A list of CircuitPython and Blinka supported boards</description>
-<lastBuildDate>Thu, 10 Dec 2026 17:35:25 -0500</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 17:35:57 -0500</lastBuildDate>
 
 <item>
+    <title>Crescent City Dev Board</title>
+    <link>https://circuitpython.org/board/hwdesigns_crescent_city/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/hwdesigns_crescent_city.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/hwdesigns_crescent_city.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/hwdesigns_crescent_city.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By HW Designs</p> <p>Crescent City is a compact ESP32-S3 development board with a built-in 0.96” OLED display, protected LiPo charging and a STEMMA QT / Qwiic connector, designed by HW Designs in New Orleans. It’s made for small connected gadgets like clocks, sensor nodes and Home Assistant displays, and it runs on a single-cell LiPo when unplugged.</p>
+
+<p><strong>Features</strong></p>
+
+<ul>
+  <li>ESP32-S3-WROOM-1-N8 module: dual-core 240 MHz, 2.4 GHz Wi-Fi and Bluetooth LE, 8 MB flash, 512 KB SRAM (no PSRAM)</li>
+  <li>0.96” 128x64 monochrome OLED (SSD1306, SPI)</li>
+  <li>Native USB-C for power, programming and the UF2 bootloader</li>
+  <li>Single-cell LiPo charging with over-charge, over-discharge and short-circuit protection, and automatic switching between USB and battery</li>
+  <li>Battery voltage sensing</li>
+  <li>VBUS (USB Power) voltage sensing</li>
+  <li>STEMMA QT / Qwiic connector for I2C sensors</li>
+  <li>Addressable RGB LED, plus BOOT and EN buttons</li>
+  <li>Breadboard-friendly headers with 12 GPIO and extra 3V3 and GND pins</li>
+</ul>
+
+<h2 id="purchase">Purchase</h2>
+
+<ul>
+  <li><a href="https://www.crowdsupply.com/hw-designs/crescent-city-dev-board">CrowdSupply - Crescent City</a></li>
+</ul>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/hwdesigns_crescent_city/</guid>
+  </item><item>
     <title>Generic ESP32C5 Mini</title>
     <link>https://circuitpython.org/board/generic_esp32c5_mini/</link>
     <description><![CDATA[  
