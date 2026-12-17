@@ -15,14 +15,6 @@
         "same54": {
             "version": "v4.0.0"
         },
-        "esp32s2": {
-            "version": "0.35.0",
-            "installer": true
-        },
-        "esp32s3": {
-            "version": "0.35.0",
-            "installer": true
-        },
         "analog": {},
         "broadcom": {},
         "cxd56": {},
@@ -51,7 +43,18 @@
 			"version": "0.36.0",
             "installer": true
         },
-        "esp32s31": {},
+        "esp32s31": {
+			"version": "0.36.0",
+            "installer": true
+        },
+        "esp32s2": {
+            "version": "0.36.0",
+            "installer": true
+        },
+        "esp32s3": {
+            "version": "0.36.0",
+            "installer": true
+        },
         "litex": {},
         "mimxrt10xx": {},
         "rp2040": {},
