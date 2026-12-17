@@ -445,6 +445,15 @@
         <a class="download-button stable bin" href="https://downloads.circuitpython.org/bin/unexpectedmaker_feathers31d/en_US/adafruit-circuitpython-unexpectedmaker_feathers31d-en_US-11.0.0.bin">DOWNLOAD .BIN NOW <i class="fas fa-download" aria-hidden="true"></i></a>
       
       
+        <button is="cp-install-button" class="installer-button" boardid="unexpectedmaker_feathers31d"
+        
+            binfile="https://downloads.circuitpython.org/bin/unexpectedmaker_feathers31d/en_US/adafruit-circuitpython-unexpectedmaker_feathers31d-en_US-11.0.0.bin"
+        
+            uf2file="https://downloads.circuitpython.org/bin/unexpectedmaker_feathers31d/en_US/adafruit-circuitpython-unexpectedmaker_feathers31d-en_US-11.0.0.uf2"
+        
+        version="11.0.0"
+        >OPEN INSTALLER <i class="fas fa-magic" aria-hidden="true"></i></button>
+      
       </div>
     </div>
     
@@ -1002,6 +1011,8 @@
   <div>
     <a class="download-button-unrecommended" href="https://adafruit-circuit-python.s3.amazonaws.com/index.html?prefix=bin/unexpectedmaker_feathers31d/">BROWSE S3<i class="fas fa-arrow-circle-right" aria-hidden="true"></i></a>
     
+    <a class="download-button-unrecommended" href="https://adafruit.github.io/Adafruit_WebSerial_ESPTool/">OPEN WEBSERIAL ESPTOOL<i class="fas fa-arrow-circle-right" aria-hidden="true"></i></a>
+    
     <div class="clear"></div>
   </div>
 </div>
@@ -1028,6 +1039,31 @@
 
 
 
+
+<div class="section unrecommended">
+  <h3>Update UF2 Bootloader</h3>
+  <p>
+    Latest version: 0.36.0
+  </p>
+  <p>
+    <strong>The bootloader allows you to load CircuitPython, MakeCode, and Arduino programs.
+      The bootloader is not CircuitPython.</strong>
+    You can check the current version of your bootloader by looking in
+    the <strong>INFO_UF2.TXT</strong> file when the <strong>BOOT</strong> drive is visible (<strong>FEATHERBOOT</strong>, <strong>CPLAYBOOT</strong>, etc.).
+  </p>
+  <p>
+    It is not necessary to update your bootloader if it is working fine.
+    Read the release notes on GitHub to see what has been changed.
+    In general, we recommend you not update the bootloader unless you know there is a problem with it
+    or a support person has asked you to try updating it.
+  </p>
+
+  
+
+  
+</div>
+
+
  
     </div>
   </div>
@@ -1035,6 +1071,19 @@
 
 
 
+
+<!--
+  CryptoJS enables post-flash MD5 verification inside the installer
+  (see adafruit/web-firmware-installer-js#23). Without it, esptool-js
+  silently skips the readback hash check, which can mask flash
+  corruption on some USB-serial bridges.
+-->
+<script src="https://cdn.jsdelivr.net/npm/crypto-js@4.2.0/crypto-js.min.js"></script>
+<script
+  src="https://cdn.jsdelivr.net/gh/adafruit/web-firmware-installer-js@2/dist/cpinstaller.min.js"
+  type="module"
+></script>
+<!--<script src="/assets/javascript/installer/cpinstaller.js" type="module"></script>-->
 
 <script src="/assets/javascript/download.js"></script>
 
