@@ -7,13 +7,15 @@ manufacturer: "Espressif"
 board_url: "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s31/esp32-s31-korvo-1/index.html"
 board_image: "espressif_esp32s31_korvo_1.jpg"
 date_added: 2026-12-21
-family: espressif
+family: esp32s31
 features:
-  - Wi-Fi
   - Bluetooth/BTLE
   - Display
   - Speaker
   - USB-C
+  - Wi-Fi
+  - Camera
+
 ---
 
 The **ESP32-S31-Korvo-1** is a multimedia development board from Espressif designed for smart audio, voice interaction, and HMI applications. It is based on the **ESP32-S31-WROOM-3** module featuring a dual-core 32-bit RISC-V processor running at up to 320 MHz, 16 MB SPI flash, and 16 MB PSRAM.
