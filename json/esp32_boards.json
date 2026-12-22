@@ -21,6 +21,17 @@
             }
         ]
     },
+    "nodemcu_esp32c2": {
+        "name": "NodeMCU ESP32-C2",
+        "chipfamily": "esp32c2",
+        "bootloader": null,
+        "releases": [
+            {
+                "version": "11.0.1",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/nodemcu_esp32c2/en_US/adafruit-circuitpython-nodemcu_esp32c2-en_US-11.0.1.bin"
+            }
+        ]
+    },
     "espressif_esp32_devkitc_v4_wroom_32e": {
         "name": "ESP32-DevKitC-V4-WROOM-32E",
         "chipfamily": "esp32",
@@ -121,11 +132,6 @@
             }
         ]
     },
-    "cezerio_mini_dev_ESP32C6": {
-        "name": "cezerio mini dev ESP32C6",
-        "chipfamily": "esp32c6",
-        "releases": []
-    },
     "unexpectedmaker_tinypico": {
         "name": "Unexpected Maker TinyPICO",
         "chipfamily": "esp32",
@@ -165,6 +171,17 @@
                 "version": "11.0.1",
                 "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/unexpectedmaker_tinys3/en_US/adafruit-circuitpython-unexpectedmaker_tinys3-en_US-11.0.1.bin",
                 "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/unexpectedmaker_tinys3/en_US/adafruit-circuitpython-unexpectedmaker_tinys3-en_US-11.0.1.uf2"
+            }
+        ]
+    },
+    "m5stack_tab5": {
+        "name": "M5Stack Tab5 IoT Development Kit",
+        "chipfamily": "esp32p4",
+        "releases": [
+            {
+                "version": "11.0.1",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/m5stack_tab5/en_US/adafruit-circuitpython-m5stack_tab5-en_US-11.0.1.bin",
+                "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/m5stack_tab5/en_US/adafruit-circuitpython-m5stack_tab5-en_US-11.0.1.uf2"
             }
         ]
     },
@@ -233,6 +250,16 @@
                 "version": "11.0.1",
                 "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/arduino_nano_esp32s3_inverted_statusled/en_US/adafruit-circuitpython-arduino_nano_esp32s3_inverted_statusled-en_US-11.0.1.bin",
                 "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/arduino_nano_esp32s3_inverted_statusled/en_US/adafruit-circuitpython-arduino_nano_esp32s3_inverted_statusled-en_US-11.0.1.uf2"
+            }
+        ]
+    },
+    "espressif_esp32c61_devkitc_1_n8r2": {
+        "name": "ESP32-C61-DevKitC-1-N8R2",
+        "chipfamily": "esp32c61",
+        "releases": [
+            {
+                "version": "11.0.1",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/espressif_esp32c61_devkitc_1_n8r2/en_US/adafruit-circuitpython-espressif_esp32c61_devkitc_1_n8r2-en_US-11.0.1.bin"
             }
         ]
     },
@@ -706,6 +733,17 @@
             }
         ]
     },
+    "espressif_esp32p4x_function_ev": {
+        "name": "ESP32-P4X-Function-EV",
+        "chipfamily": "esp32p4",
+        "releases": [
+            {
+                "version": "11.0.1",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/espressif_esp32p4x_function_ev/en_US/adafruit-circuitpython-espressif_esp32p4x_function_ev-en_US-11.0.1.bin",
+                "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/espressif_esp32p4x_function_ev/en_US/adafruit-circuitpython-espressif_esp32p4x_function_ev-en_US-11.0.1.uf2"
+            }
+        ]
+    },
     "m5stack_atoms3r": {
         "name": "AtomS3R",
         "chipfamily": "esp32s3",
@@ -804,6 +842,17 @@
             }
         ]
     },
+    "espressif_esp32p4_function_ev": {
+        "name": "ESP32-P4-Function-EV-Board",
+        "chipfamily": "esp32p4",
+        "releases": [
+            {
+                "version": "11.0.1",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/espressif_esp32p4_function_ev/en_US/adafruit-circuitpython-espressif_esp32p4_function_ev-en_US-11.0.1.bin",
+                "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/espressif_esp32p4_function_ev/en_US/adafruit-circuitpython-espressif_esp32p4_function_ev-en_US-11.0.1.uf2"
+            }
+        ]
+    },
     "oxocard_science": {
         "name": "Oxocard Science Card",
         "chipfamily": "esp32",
@@ -821,6 +870,16 @@
             {
                 "version": "11.0.1",
                 "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/lilygo_ttgo_tdisplay_esp32_4m/en_US/adafruit-circuitpython-lilygo_ttgo_tdisplay_esp32_4m-en_US-11.0.1.bin"
+            }
+        ]
+    },
+    "espressif_esp32s31_korvo_1": {
+        "name": "ESP32-S31-Korvo-1",
+        "chipfamily": "esp32s31",
+        "releases": [
+            {
+                "version": "11.0.1",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/espressif_esp32s31_korvo_1/en_US/adafruit-circuitpython-espressif_esp32s31_korvo_1-en_US-11.0.1.bin"
             }
         ]
     },
@@ -1459,6 +1518,17 @@
             }
         ]
     },
+    "adafruit_p4gpio": {
+        "name": "Adafruit P4 GPIO",
+        "chipfamily": "esp32p4",
+        "releases": [
+            {
+                "version": "11.0.1",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/adafruit_p4gpio/en_US/adafruit-circuitpython-adafruit_p4gpio-en_US-11.0.1.bin",
+                "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/adafruit_p4gpio/en_US/adafruit-circuitpython-adafruit_p4gpio-en_US-11.0.1.uf2"
+            }
+        ]
+    },
     "waveshare_esp32_s3_touch_lcd_2_8": {
         "name": "ESP32S3-TOUCH-LCD-2.8",
         "chipfamily": "esp32s3",
@@ -1467,6 +1537,16 @@
                 "version": "11.0.1",
                 "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/waveshare_esp32_s3_touch_lcd_2_8/en_US/adafruit-circuitpython-waveshare_esp32_s3_touch_lcd_2_8-en_US-11.0.1.bin",
                 "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/waveshare_esp32_s3_touch_lcd_2_8/en_US/adafruit-circuitpython-waveshare_esp32_s3_touch_lcd_2_8-en_US-11.0.1.uf2"
+            }
+        ]
+    },
+    "pcbcupid_glyph_h2": {
+        "name": "Pcbcupid GLYPH H2",
+        "chipfamily": "esp32h2",
+        "releases": [
+            {
+                "version": "11.0.1",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/pcbcupid_glyph_h2/en_US/adafruit-circuitpython-pcbcupid_glyph_h2-en_US-11.0.1.bin"
             }
         ]
     },
@@ -2028,6 +2108,18 @@
             }
         ]
     },
+    "unexpectedmaker_feathers31d": {
+        "name": "Unexpected Maker FeatherS31[D]",
+        "chipfamily": "esp32s31",
+        "bootloader": null,
+        "releases": [
+            {
+                "version": "11.0.1",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/unexpectedmaker_feathers31d/en_US/adafruit-circuitpython-unexpectedmaker_feathers31d-en_US-11.0.1.bin",
+                "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/unexpectedmaker_feathers31d/en_US/adafruit-circuitpython-unexpectedmaker_feathers31d-en_US-11.0.1.uf2"
+            }
+        ]
+    },
     "adafruit_mini_sparkle_motion": {
         "name": "Adafruit Mini Sparkle Motion",
         "chipfamily": "esp32",
@@ -2377,6 +2469,17 @@
             }
         ]
     },
+    "solderparty_esp32p4_stamp_xl": {
+        "name": "ESP32-P4 Stamp XL",
+        "chipfamily": "esp32p4",
+        "releases": [
+            {
+                "version": "11.0.1",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/solderparty_esp32p4_stamp_xl/en_US/adafruit-circuitpython-solderparty_esp32p4_stamp_xl-en_US-11.0.1.bin",
+                "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/solderparty_esp32p4_stamp_xl/en_US/adafruit-circuitpython-solderparty_esp32p4_stamp_xl-en_US-11.0.1.uf2"
+            }
+        ]
+    },
     "adafruit_feather_esp32s2_tft": {
         "name": "Feather ESP32-S2 with TFT",
         "chipfamily": "esp32s2",
@@ -2501,6 +2604,16 @@
                 "version": "11.0.1",
                 "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/pcbcupid_glyph_s3/en_US/adafruit-circuitpython-pcbcupid_glyph_s3-en_US-11.0.1.bin",
                 "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/pcbcupid_glyph_s3/en_US/adafruit-circuitpython-pcbcupid_glyph_s3-en_US-11.0.1.uf2"
+            }
+        ]
+    },
+    "espressif_esp8684_devkitc_02_n4": {
+        "name": "ESP8684-DevKitC-02C-N4",
+        "chipfamily": "esp32c2",
+        "releases": [
+            {
+                "version": "11.0.1",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/espressif_esp8684_devkitc_02_n4/en_US/adafruit-circuitpython-espressif_esp8684_devkitc_02_n4-en_US-11.0.1.bin"
             }
         ]
     },
@@ -2842,6 +2955,16 @@
             }
         ]
     },
+    "espressif_esp32h2_devkitm_1_n4": {
+        "name": "ESP32-H2-DevKitM-1-N4",
+        "chipfamily": "esp32h2",
+        "releases": [
+            {
+                "version": "11.0.1",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/espressif_esp32h2_devkitm_1_n4/en_US/adafruit-circuitpython-espressif_esp32h2_devkitm_1_n4-en_US-11.0.1.bin"
+            }
+        ]
+    },
     "vidi_x": {
         "name": "VIDI X V1.1",
         "chipfamily": "esp32",
@@ -2913,6 +3036,18 @@
             {
                 "version": "11.0.1",
                 "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/xteink_x4/en_US/adafruit-circuitpython-xteink_x4-en_US-11.0.1.bin"
+            }
+        ]
+    },
+    "adafruit_metro_esp32p4": {
+        "name": "Metro ESP32-P4",
+        "chipfamily": "esp32p4",
+        "bootloader": "https://adafruit-circuit-python.s3.amazonaws.com/bootloaders/esp32/adafruit_metro_esp32p4/tinyuf2-adafruit_metro_esp32p4-0.36.0.zip",
+        "releases": [
+            {
+                "version": "11.0.1",
+                "binfile": "https://adafruit-circuit-python.s3.amazonaws.com/bin/adafruit_metro_esp32p4/en_US/adafruit-circuitpython-adafruit_metro_esp32p4-en_US-11.0.1.bin",
+                "uf2file": "https://adafruit-circuit-python.s3.amazonaws.com/bin/adafruit_metro_esp32p4/en_US/adafruit-circuitpython-adafruit_metro_esp32p4-en_US-11.0.1.uf2"
             }
         ]
     }
