@@ -2,17 +2,17 @@
 {% if page.board_alias != nil %}
     {% assign board_id = page.board_alias %}
 {% endif %}
+{% assign bootloader_info = site.data.bootloaders.bootloaders[page.family] %}
+{% assign bootloader_release = site.data.bootloaders.bootloader_releases[bootloader_info.bootloader] %}
+{% assign bootloader_version = bootloader_release.version | default: "" %}
+{% assign bootloader_id = page.bootloader_id | default: "" %}
+{% assign bootloader_instructions = page.bootloader_nonstandard_entry_instructions %}
 {% assign board = site.data.files | where: "id", board_id %}
 {% if board[0] %}
 {% assign stable = board[0].versions | where: "stable", true | sort: "version" %}
 {% assign unstable = board[0].versions | where: "stable", false | sort: "version" %}
-{% assign bootloaders = site.data.bootloaders.bootloaders %}
 {% assign modules = site.data.modules.modules %}
-{% assign bootloader_info = bootloaders[page.family] %}
-{% assign bootloader_version = bootloader_info.version %}
-{% assign bootloader_id = page.bootloader_id %}
 {% assign releases = stable | concat: unstable %}
-{% assign bootloader_instructions = page.bootloader_nonstandard_entry_instructions %}
 {% capture download_url %}https://downloads.circuitpython.org/bin/{{ board_id}}{% endcapture %}
 {% for version in releases %}
   <div class="section {% if version.stable %}stable{% else %}unstable{% endif %}">
@@ -55,7 +55,7 @@
       Your testing is invaluable: it helps us uncover and find issues quickly.
     </p>
     {% endif %}
-    {% if page.family == 'nrf52840' %}
+    {% if bootloader_info.bootloader == 'nrf52' %}
       <p>
         <strong>On nRF boards, CircuitPython 8.2.0 and later require UF2 bootloader version 0.6.1 or later.
         Older bootloaders cannot load the firmware. See <em>Update UF2 Bootloader</em> below.</strong>
@@ -220,7 +220,7 @@
   </p>
   <div>
     <a class="download-button-unrecommended" href="https://adafruit-circuit-python.s3.amazonaws.com/index.html?prefix=bin/{{ board_id }}/">BROWSE S3<i class="fas fa-arrow-circle-right" aria-hidden="true"></i></a>
-    {% if bootloader_info and bootloader_info.installer and bootloader_info.installer == true %}
+    {% if board[0] and bootloader_info.installer == true %}
     <a class="download-button-unrecommended" href="https://adafruit.github.io/Adafruit_WebSerial_ESPTool/">OPEN WEBSERIAL ESPTOOL<i class="fas fa-arrow-circle-right" aria-hidden="true"></i></a>
     {% endif %}
     <div class="clear"></div>
@@ -247,13 +247,11 @@
 
 
 {% comment %}
-Only output bootloader information if we have complete info about a board, and we know the latest
-version of its bootloader family.
-By the way, boolean operation precedence is right to left! (yeesh)
+Show bootloader instructions when the board has a bootloader ID and its bootloader has a release version.
 {% endcomment %}
 
-{% if bootloader_version and bootloader_id %}
-{% if page.family == 'esp32s2' or page.family == 'esp32s3' %}
+{% if bootloader_version != "" and bootloader_id != "" %}
+{% if bootloader_info.bootloader == 'tinyuf2' %}
 <div class="section unrecommended">
   <h3>Install, Repair, or Update UF2 Bootloader</h3>
   <p>
@@ -270,7 +268,7 @@ By the way, boolean operation precedence is right to left! (yeesh)
   </p>
   <p>
     In general, it is not necessary to update TinyUF2 at every version change.
-    You can read the <a href="https://github.com/adafruit/tinyuf2/releases">release notes on GitHub</a> to see what has been changed.
+    You can read the <a href="https://github.com/{{ bootloader_release.repository }}/releases">release notes on GitHub</a> to see what has been changed.
     Update if you've been told about a necessary change or a bug fix.
   </p>
   <p><strong><em>Note:</em></strong>
@@ -354,7 +352,7 @@ By the way, boolean operation precedence is right to left! (yeesh)
     or a support person has asked you to try updating it.
   </p>
 
-  {% if page.family == 'nrf52840' %}
+  {% if bootloader_info.bootloader == 'nrf52' %}
   <p>
     <strong>On nRF boards, CircuitPython 8.2.0 and later require UF2 bootloader version 0.6.1 or later.
       Older bootloaders cannot load the firmware.
@@ -370,11 +368,11 @@ By the way, boolean operation precedence is right to left! (yeesh)
     Then you will need to reload CircuitPython.
   </p>
   <div>
-    <a class="download-button-unrecommended" href="https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/tag/{{ bootloader_version }}">BROWSE ON GITHUB<i class="fab fa-github" aria-hidden="true"></i></a>
+    <a class="download-button-unrecommended" href="https://github.com/{{ bootloader_release.repository }}/releases/tag/{{ bootloader_version }}">BROWSE ON GITHUB<i class="fab fa-github" aria-hidden="true"></i></a>
   </div>
   {% endif %}
 
-  {% if page.family == 'samd21' or page.family == 'samd51' or page.family == 'same51' or page.family == 'same54' %}
+  {% if bootloader_info.bootloader == 'samdx1' %}
   <p>
     To update, first save the contents of <strong>CIRCUITPY</strong>, just in case.
     Then double-click the reset button to show the <strong>BOOT</strong> drive.
@@ -384,10 +382,10 @@ By the way, boolean operation precedence is right to left! (yeesh)
     Then you will need to reload CircuitPython.
   </p>
   <p>
-    <a class="download-button" href="https://github.com/adafruit/uf2-samdx1/releases/download/{{ bootloader_version }}/update-bootloader-{{ bootloader_id }}-{{ bootloader_version }}.uf2">DOWNLOAD UPDATER UF2<i class="fas fa-download" aria-hidden="true"></i></a>
+    <a class="download-button" href="https://github.com/{{ bootloader_release.repository }}/releases/download/{{ bootloader_version }}/update-bootloader-{{ bootloader_id }}-{{ bootloader_version }}.uf2">DOWNLOAD UPDATER UF2<i class="fas fa-download" aria-hidden="true"></i></a>
   </p>
   <div>
-    <a class="download-button-unrecommended" href="https://github.com/adafruit/uf2-samdx1/releases/tag/{{ bootloader_version }}">BROWSE ON GITHUB<i class="fab fa-github" aria-hidden="true"></i></a>
+    <a class="download-button-unrecommended" href="https://github.com/{{ bootloader_release.repository }}/releases/tag/{{ bootloader_version }}">BROWSE ON GITHUB<i class="fab fa-github" aria-hidden="true"></i></a>
   </div>
   {% endif %}
 </div>
