@@ -9,7 +9,6 @@ board_image: "omnimc_sensor_board.jpg"
 date_added: 2026-12-31
 family: rp2350
 features:
-  - Raspberry Pi HAT+ Form Factor
   - STEMMA QT/QWIIC
   - USB-C
 
