@@ -4,9 +4,65 @@
     <title>CircuitPython.org Boards</title>
 <link>https://circuitpython.org/</link>
 <description>A list of CircuitPython and Blinka supported boards</description>
-<lastBuildDate>Mon, 28 Dec 2026 05:05:30 -0500</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 19:29:14 -0500</lastBuildDate>
 
 <item>
+    <title>OmniMC Sensor Board</title>
+    <link>https://circuitpython.org/board/omnimc_sensor_board/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/omnimc_sensor_board.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/omnimc_sensor_board.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/omnimc_sensor_board.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Soldered</p> <p>The OmniMC Sensor Board is a Raspberry Pi HAT+ form factor personality module for the <a href="https://www.altera.com/products/devkit/po-3000/agilex-3-fpga-and-soc-c-series-development-kit">Agilex 3</a> or <a href="https://www.altera.com/products/devkit/po-3196/agilex-5-fpga-e-series-013b-development-kit">Agilex 5</a> development kits that turns them into OpenBMC development kits.</p>
+
+<p>It includes a variety of sensors and devices to assist with the development of custom chassis management systems.  Central to the design is a 4-wire fan and a programmable resistive heater.  An RP2350 MCU is provided to control the heater and provide additional interaction.  This CircuitPython port is provided to make utilizing the RP2350 as easy as possible for controlling the heater or exercising the UART.</p>
+
+<p>Features:</p>
+<ul>
+  <li>RP2350A dual 150MHz Cortex M33</li>
+  <li>Shared Peripherals
+    <ul>
+      <li>I2C/I3C Temp Sensor</li>
+      <li>Dual I2C/I3C Power Meters</li>
+      <li>qwiiic connector</li>
+    </ul>
+  </li>
+  <li>FPGA Connected Peripherals
+    <ul>
+      <li>4-wire Fan</li>
+      <li>SPI Accelerometer</li>
+      <li>I2C EEPROM</li>
+      <li>qwiic connector</li>
+    </ul>
+  </li>
+  <li>MCU Connected Peripherals
+    <ul>
+      <li>PWM Resistive Heater</li>
+      <li>Potentiometer</li>
+      <li>User Button</li>
+      <li>qwiic connector</li>
+    </ul>
+  </li>
+</ul>
+
+<h2 id="purchase">Purchase</h2>
+
+<ul>
+  <li><a href="https://www.crowdsupply.com/soldered/omnimc-sensor-board">Crowd Supply</a></li>
+</ul>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/omnimc_sensor_board/</guid>
+  </item><item>
     <title>ESP32-S31-Korvo-1</title>
     <link>https://circuitpython.org/board/espressif_esp32s31_korvo_1/</link>
     <description><![CDATA[  

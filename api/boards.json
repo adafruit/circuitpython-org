@@ -9120,6 +9120,26 @@
         "description": "<p>This is the badge for the Open Hardware Summit in NYC on on March 13th.<a href=\"https://2020.oshwa.org/\">Conference Link</a></p><p>It is going to be in a wrist watch form factor with several awesome features.</p><ul>  <li>Rigado BMD340 (Nordic nRF52840)</li>  <li>1.54” LCD</li>  <li>4 user buttons</li>  <li>BME680 Temperature, Pressure, and Humidity sensor</li>  <li>APDS-9960 Gesture Sensor</li>  <li>LSM9DS1 9DoF IMU</li>  <li>SPH0645LM4H-B Microphone (Optional)</li>  <li>Sparkfun QWIIC connector</li>  <li>LiPo Charger</li></ul><h2 id=\"purchase\">Purchase</h2><p>Not available for direct purchase.The badge will be given to all attendees of the Open Hardware Summit!</p>"
     },
     {
+        "board_id": "omnimc_sensor_board",
+        "title": "OmniMC Sensor Board Download",
+        "name": "OmniMC Sensor Board",
+        "board_url": [
+            "https://www.crowdsupply.com/soldered/omnimc-sensor-board"
+        ],
+        "board_image": "omnimc_sensor_board.jpg",
+        "date_added": "2026-12-31",
+        "family": "rp2350",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+            "STEMMA QT/QWIIC",
+            "USB-C"
+        ],
+        "url_path": "/board/omnimc_sensor_board/",
+        "description": "<p>The OmniMC Sensor Board is a Raspberry Pi HAT+ form factor personality module for the <a href=\"https://www.altera.com/products/devkit/po-3000/agilex-3-fpga-and-soc-c-series-development-kit\">Agilex 3</a> or <a href=\"https://www.altera.com/products/devkit/po-3196/agilex-5-fpga-e-series-013b-development-kit\">Agilex 5</a> development kits that turns them into OpenBMC development kits.</p><p>It includes a variety of sensors and devices to assist with the development of custom chassis management systems.  Central to the design is a 4-wire fan and a programmable resistive heater.  An RP2350 MCU is provided to control the heater and provide additional interaction.  This CircuitPython port is provided to make utilizing the RP2350 as easy as possible for controlling the heater or exercising the UART.</p><p>Features:</p><ul>  <li>RP2350A dual 150MHz Cortex M33</li>  <li>Shared Peripherals    <ul>      <li>I2C/I3C Temp Sensor</li>      <li>Dual I2C/I3C Power Meters</li>      <li>qwiiic connector</li>    </ul>  </li>  <li>FPGA Connected Peripherals    <ul>      <li>4-wire Fan</li>      <li>SPI Accelerometer</li>      <li>I2C EEPROM</li>      <li>qwiic connector</li>    </ul>  </li>  <li>MCU Connected Peripherals    <ul>      <li>PWM Resistive Heater</li>      <li>Potentiometer</li>      <li>User Button</li>      <li>qwiic connector</li>    </ul>  </li></ul><h2 id=\"purchase\">Purchase</h2><ul>  <li><a href=\"https://www.crowdsupply.com/soldered/omnimc-sensor-board\">Crowd Supply</a></li></ul>"
+    },
+    {
         "board_id": "omnimo_nrf52840",
         "title": "Omnimo nRF52840 Download",
         "name": "Omnimo nRF52840",
