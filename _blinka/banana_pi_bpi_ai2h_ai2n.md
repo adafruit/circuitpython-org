@@ -3,8 +3,8 @@ layout: download
 board_id: "banana_pi_bpi_ai2h_ai2n"
 platformdetect_ids:
   - "BANANA_PI_AI2N"
-title: "Banana Pi BPI-AI2H with BPI-AI2N Carrier Download"
-name: "Banana Pi BPI-AI2H with BPI-AI2N Carrier"
+title: "Banana Pi BPI-AI2N Download"
+name: "Banana Pi BPI-AI2N"
 manufacturer: "SinoVoip"
 board_url:
  - "https://docs.banana-pi.org/en/BPI-AI2N/BananaPi_BPI-AI2N"

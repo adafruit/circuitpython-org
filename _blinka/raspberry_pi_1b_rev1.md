@@ -8,7 +8,7 @@ name: "Pi 1 Model B Rev 1"
 manufacturer: "Raspberry Pi"
 board_url:
  - "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#old-style-revision-codes"
-board_image: "unknown.jpg"
+board_image: "raspberry_pi_1b_rev1.jpg"
 download_instructions: "https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/installing-circuitpython-on-raspberry-pi"
 downloads_display: true
 blinka: true
