@@ -15,5 +15,3 @@ features:
 ---
 
 The Light Path Menorah is an RP2040 board with 4 MiB of flash, two mirrored chains of 76 NeoPixels, and buttons for choosing the night and scene. It also has battery voltage monitoring and a STEMMA QT connector.
-
-Prototype photograph by Limor Fried, resized and padded for this site. [Source](https://github.com/adafruit/circuitpython/pull/12039#issuecomment-7425025455)
