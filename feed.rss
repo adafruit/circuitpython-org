@@ -4,7 +4,7 @@
     <title>CircuitPython.org Boards</title>
 <link>https://circuitpython.org/</link>
 <description>A list of CircuitPython and Blinka supported boards</description>
-<lastBuildDate>Thu, 31 Dec 2026 14:56:12 -0500</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 15:48:08 -0500</lastBuildDate>
 
 <item>
     <title>OmniMC Sensor Board</title>
@@ -63,6 +63,114 @@
     <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
     <guid>https://circuitpython.org/board/omnimc_sensor_board/</guid>
   </item><item>
+    <title>MIMXRT1010-EVK (Zephyr)</title>
+    <link>https://circuitpython.org/board/nxp_mimxrt1010_evk/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/imxrt1010_evk.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/imxrt1010_evk.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/imxrt1010_evk.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By NXP</p> <p>The MIMXRT1010-EVK is an evaluation board for NXP’s i.MX RT1011 Cortex-M7 processor. The Zephyr HEX contains the Adaboot bootloader and CircuitPython for use with a programmer. Use the UF2 to update a board that already has a compatible Adaboot installation.</p>
+
+<p>This download uses the Zephyr port of CircuitPython. For the standard build, see the <a href="/board/imxrt1010_evk/">MIMXRT1010-EVK download page</a>.</p>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/nxp_mimxrt1010_evk/</guid>
+  </item><item>
+    <title>T-Keyboard-S3</title>
+    <link>https://circuitpython.org/board/lilygo_tkeyboard_s3/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/lilygo_tkeyboard_s3.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/lilygo_tkeyboard_s3.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/lilygo_tkeyboard_s3.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By LILYGO</p> <p>The T-Keyboard-S3 is an ESP32-S3 keypad with four keys, four 128×128 LCDs, and four addressable RGB LEDs. It has 16 MB of flash and 8 MB of PSRAM. In CircuitPython, <code class="language-plaintext highlighter-rouge">board.DISPLAY</code> refers to the first screen.</p>
+
+<p>Photograph by LILYGO, resized and padded for this site. <a href="https://github.com/Xinyuan-LilyGO/T-Keyboard-S3#actual-product-image">Source</a></p>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/lilygo_tkeyboard_s3/</guid>
+  </item><item>
+    <title>Freenove ESP32 Display 3.5-inch</title>
+    <link>https://circuitpython.org/board/freenove_esp32_display_3_5/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/freenove_esp32_display_3_5.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/freenove_esp32_display_3_5.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/freenove_esp32_display_3_5.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Freenove</p> <p>This Freenove board combines an ESP32-WROOM-32E with 4 MB of flash and a 3.5-inch 480×320 resistive touchscreen. The board also has a microSD slot, a speaker, and LiPo charging. Install CircuitPython using the serial BIN download.</p>
+
+<p>Photograph by Freenove, resized and padded for this site. <a href="https://docs.freenove.com/projects/fnk0103/en/latest/fnk0103/codes/tutorial/Freenove_ESP32_Display.html#freenove-esp32-display-models">Source</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a></p>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/freenove_esp32_display_3_5/</guid>
+  </item><item>
+    <title>Framework Laptop 16 Input Module</title>
+    <link>https://circuitpython.org/board/framework_inputmodule/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/framework_inputmodule.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/framework_inputmodule.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/framework_inputmodule.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Framework</p> <p>This build is for RP2040-based Framework Laptop 16 Input Modules. It includes pin names for the keyboard, macropad, numpad, and LED Matrix. The build was tested with the keyboard, macropad, and LED Matrix.</p>
+
+<p>Photograph by Framework Computer Inc., resized and padded for this site. <a href="https://github.com/FrameworkComputer/InputModules/blob/main/README.md">Source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/framework_inputmodule/</guid>
+  </item><item>
+    <title>ESP32-S3-DevKitC-1-N32R8 v1.1</title>
+    <link>https://circuitpython.org/board/espressif_esp32s3_devkitc_1_n32r8_v1_1/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/espressif_esp32s3_devkitc_1.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/espressif_esp32s3_devkitc_1.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/espressif_esp32s3_devkitc_1.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Espressif</p> <p>This build is for the v1.1 ESP32-S3-DevKitC-1 with an ESP32-S3-WROOM-2-N32R8V module, 32 MB of flash, and 8 MB of PSRAM. Revision v1.1 connects the onboard RGB LED to GPIO38. The <a href="/board/espressif_esp32s3_devkitc_1_n32r8/">original revision</a> uses GPIO48.</p>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/espressif_esp32s3_devkitc_1_n32r8_v1_1/</guid>
+  </item><item>
     <title>ESP32-S31-Korvo-1</title>
     <link>https://circuitpython.org/board/espressif_esp32s31_korvo_1/</link>
     <description><![CDATA[  
@@ -101,6 +209,162 @@
     
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <guid>https://circuitpython.org/board/espressif_esp32s31_korvo_1/</guid>
+  </item><item>
+    <title>Metro M7 with microSD (Zephyr)</title>
+    <link>https://circuitpython.org/board/adafruit_metro_m7_zephyr/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/adafruit_metro_m7_1011_sd.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/adafruit_metro_m7_1011_sd.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/adafruit_metro_m7_1011_sd.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Adafruit</p> <p>This build targets the Metro M7 hardware with the microSD slot and i.MX RT1011 processor.</p>
+
+<p>This download uses the Zephyr port of CircuitPython. For the standard build, see the <a href="/board/adafruit_metro_m7_1011_sd/">Metro M7 with microSD download page</a>.</p>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/adafruit_metro_m7_zephyr/</guid>
+  </item><item>
+    <title>Metro M7 with AirLift (Zephyr)</title>
+    <link>https://circuitpython.org/board/adafruit_metro_m7_airlift_zephyr/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/metro_m7_1011.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/metro_m7_1011.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/metro_m7_1011.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Adafruit</p> <p>This build targets the Metro M7 hardware with the AirLift coprocessor. CircuitPython 11.0.1 on Zephyr runs without AirLift Wi-Fi.</p>
+
+<p>This download uses the Zephyr port of CircuitPython. For the standard build, see the <a href="/board/metro_m7_1011/">Metro M7 with AirLift download page</a>.</p>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/adafruit_metro_m7_airlift_zephyr/</guid>
+  </item><item>
+    <title>Metro CH32V407 (Zephyr)</title>
+    <link>https://circuitpython.org/board/adafruit_metro_ch32v407_zephyr/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/adafruit_metro_ch32v407_zephyr.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/adafruit_metro_ch32v407_zephyr.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/adafruit_metro_ch32v407_zephyr.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Adafruit</p> <p>The Metro CH32V407 is a USB-C development board with a 200 MHz RISC-V microcontroller, 200 KB of RAM, 4 MB of SPI flash, and Arduino-style headers.</p>
+
+<p>For a board with Adaboot installed, double-tap Reset to open the <code class="language-plaintext highlighter-rouge">ADABOOT</code> drive, then copy the UF2 for this model.</p>
+
+<p>Photograph of the Rev A prototype during NeoPixel testing, by Mikey Sklar. <a href="https://github.com/adafruit/circuitpython/pull/12110#issuecomment-7823258073">Source</a></p>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/adafruit_metro_ch32v407_zephyr/</guid>
+  </item><item>
+    <title>MacroPad RP2040 (Zephyr)</title>
+    <link>https://circuitpython.org/board/adafruit_macropad_rp2040_zephyr/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/adafruit_macropad_rp2040.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/adafruit_macropad_rp2040.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/adafruit_macropad_rp2040.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Adafruit</p> <p>The MacroPad RP2040 has 12 keys, a rotary encoder, an OLED display, and a NeoPixel under each key.</p>
+
+<p>This download uses the Zephyr port of CircuitPython. For the standard build, see the <a href="/board/adafruit_macropad_rp2040/">MacroPad RP2040 download page</a>.</p>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/adafruit_macropad_rp2040_zephyr/</guid>
+  </item><item>
+    <title>Light Path Menorah</title>
+    <link>https://circuitpython.org/board/adafruit_light_path_menorah/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/adafruit_light_path_menorah.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/adafruit_light_path_menorah.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/adafruit_light_path_menorah.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Adafruit</p> <p>The Light Path Menorah is an RP2040 board with 4 MiB of flash, two mirrored chains of 76 NeoPixels, and buttons for choosing the night and scene. It also has battery voltage monitoring and a STEMMA QT connector.</p>
+
+<p>Prototype photograph by Limor Fried, resized and padded for this site. <a href="https://github.com/adafruit/circuitpython/pull/12039#issuecomment-7425025455">Source</a></p>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/adafruit_light_path_menorah/</guid>
+  </item><item>
+    <title>ItsyBitsy nRF52840 Express (Zephyr)</title>
+    <link>https://circuitpython.org/board/adafruit_itsybitsy_nrf52840_zephyr/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/itsybitsy_nrf52840_express.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/itsybitsy_nrf52840_express.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/itsybitsy_nrf52840_express.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Adafruit</p> <p>The ItsyBitsy nRF52840 Express is a compact, breadboard-friendly board with native USB and Bluetooth Low Energy.</p>
+
+<p>This download uses the Zephyr port of CircuitPython. For the standard build, see the <a href="/board/itsybitsy_nrf52840_express/">ItsyBitsy nRF52840 Express download page</a>.</p>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/adafruit_itsybitsy_nrf52840_zephyr/</guid>
+  </item><item>
+    <title>Circuit Playground Bluefruit (Zephyr)</title>
+    <link>https://circuitpython.org/board/adafruit_circuitplayground_bluefruit_zephyr/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/circuitplayground_bluefruit.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/circuitplayground_bluefruit.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/circuitplayground_bluefruit.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Adafruit</p> <p>Circuit Playground Bluefruit pairs the Nordic nRF52840 with built-in NeoPixels, buttons, sensors, and a speaker. Its large pads accept alligator clips.</p>
+
+<p>This download uses the Zephyr port of CircuitPython. For the standard build, see the <a href="/board/circuitplayground_bluefruit/">Circuit Playground Bluefruit download page</a>.</p>
+ ]]></description>
+    
+    <category>CircuitPython</category>
+    
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/board/adafruit_circuitplayground_bluefruit_zephyr/</guid>
   </item><item>
     <title>Crescent City Dev Board</title>
     <link>https://circuitpython.org/board/hwdesigns_crescent_city/</link>

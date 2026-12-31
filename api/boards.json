@@ -206,6 +206,31 @@
         "description": "<p>Why buy an Apple watch when you can spend your weekends building a microcontroller based “smart” watch instead? The TG-Watch is an open source, not-dumb watch meant for makers who want to hack on their watch, people who want to bring Python with them everywhere, or as a great starting point to learn about programming.</p><h2 id=\"technical-details\">Technical details</h2><ul>  <li>240x240, 1.54” LCD</li>  <li>capacitive touchscreen</li>  <li>USB-C port (2.0)</li>  <li>Step counter and pedometer</li>  <li>Vibration motor and haptic motor driver</li>  <li>Bluetooth 5, Bluetooth mesh, Thread, ZigBee</li></ul><h2 id=\"learn-more\">Learn More</h2><ul>  <li><a href=\"https://github.com/TG-Techie/TG-Watch02-PCB\">Download PCB Files on Github</a></li></ul>"
     },
     {
+        "board_id": "adafruit_circuitplayground_bluefruit_zephyr",
+        "title": "Circuit Playground Bluefruit (Zephyr) Download",
+        "name": "Circuit Playground Bluefruit (Zephyr)",
+        "board_url": [
+            "https://www.adafruit.com/product/4333",
+            "https://www.adafruit.com/product/764",
+            "https://www.adafruit.com/product/4504",
+            "https://www.adafruit.com/product/4371"
+        ],
+        "board_image": "circuitplayground_bluefruit.jpg",
+        "date_added": "2026-12-21",
+        "family": "zephyr",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+            "Speaker",
+            "Solder-Free Alligator Clip",
+            "Bluetooth/BTLE",
+            "OSHWA Certified"
+        ],
+        "url_path": "/board/adafruit_circuitplayground_bluefruit_zephyr/",
+        "description": "<p>Circuit Playground Bluefruit pairs the Nordic nRF52840 with built-in NeoPixels, buttons, sensors, and a speaker. Its large pads accept alligator clips.</p><p>This download uses the Zephyr port of CircuitPython. For the standard build, see the <a href=\"/board/circuitplayground_bluefruit/\">Circuit Playground Bluefruit download page</a>.</p>"
+    },
+    {
         "board_id": "adafruit_clue_nrf52840_zephyr",
         "title": "Adafruit CLUE (Zephyr) Download",
         "name": "Adafruit CLUE (Zephyr)",
@@ -1029,6 +1054,27 @@
         "description": "<p>What’s smaller than a Feather but larger than a Trinket? It’s an Adafruit ItsyBitsy ESP32, a powerful processor PCB with a plethora of pins! It features the ESP32 Pico module, an FCC-certified module that contains an ESP32 chip with dual-core 240MHz Tensilica processor, WiFi, and Bluetooth classic + BLE, configured with 8 MB of Flash memory, and 2 MB of PSRAM.</p><p>We’ve added some handy accessories like a USB to serial converter chip, power regulator, USB Micro B, buttons, NeoPixel, and Stemma QT I2C connector to outfit this super-hero chip for any task you want to throw it at. This is also an ultra low power ESP32 board with a deep sleep current consumption of 10uA!</p><p>At the core of the Itsy is the ESP32 (PICO ECO V3) chip, which is a single 2.4 GHz Wi-Fi and Bluetooth combo chip designed with TSMC’s 40 nm low-power technology. The ESP32 PICO in particular integrates all peripheral components seamlessly, including a crystal oscillator, flash, PSRAM, filter capacitors, and RF matching links in one single package. This makes it perfect for stuffing into a small space as the ItsyBitsy.</p><p>Please note, like other ESP32 modules, the ItsyBitsy ESP32 does not have native USB support - instead, there’s a USB to serial converter chip. This means it cannot act like a USB keyboard or mouse, but it does have BLE and BT classic, so you could use it wirelessly.</p><h2 id=\"technical-details\">Technical details</h2><ul>  <li>Same size, form-factor as the remaining ItsyBitsy mainboards - with a similar but not identical pinout (there are no pins at the end of the board like most other Itsy’s due to the radio antenna being there)</li>  <li>USB Micro B - To maintain compatibility with the rest of the ItsyBitsy’s</li>  <li>ESP32 V2 03 Dual Core 240MHz Xtensa processor - the ESP32 you know and love, with the latest engineering fixes. Massive user base and thousands of existing projects and libraries to use.</li>  <li>WiFi, Bluetooth LE, and BT Classic for any IoT project usage</li>  <li>8 MB Flash &amp; 2 MB PSRAM</li>  <li>USB to Serial converter built-in with high-speed UART for debugging and uploading, auto-reset circuit works perfectly with any ESP32 uploading tool.</li>  <li>Can be used with Arduino IDE, CircuitPython or MicroPython</li>  <li>Built-in RGB NeoPixel LED with power control to reduce quiescent power in deep sleep</li>  <li>Built-in Red LED on pin D13</li>  <li>5V level-shifted output on D5, perfect for driving NeoPixels or other devices that want 5V logic signal</li>  <li>Battery input pads on the underside with diode protection for external battery packs up to 6V input</li>  <li>20 General Purpose “IO” pins:</li>  <li>20 Pads expose pins from the ESP32:</li>  <li>3 are analog input only (A3, A4, A5)</li>  <li>1 is digital output only (5) with 5V level shifted up</li>  <li>13 x 12-bit analog inputs (A0, A1, A2, A3, A4, A5, D12, D13, D14, SDA, SCL, D32, D33)</li>  <li>Dual 8-bit analog output DACs on A0/A1</li>  <li>PWM outputs on any pin</li>  <li>I2C port with STEMMA QT plug-n-play connector - a second I2C port can be defined on any other pins.</li>  <li>Hardware UART in addition to the USB-serial UART</li>  <li>Hardware SPI on the high speed SPI peripheral pins - a second SPI port can be defined on any other pins.</li>  <li>Hardware I2S on any pins</li>  <li>8 x Capacitive Touch with no additional components required</li>  <li>3.3V regulator with 600mA peak output</li>  <li>Light sleep at 4mA, deep sleep at ~10uA</li>  <li>Reset switch for starting your project code over, for entering bootloader mode or for user reading</li>  <li>User switch on pin 35</li>  <li>Really small</li></ul><h2 id=\"tutorials\">Tutorials</h2><ul>  <li><a href=\"https://learn.adafruit.com/adafruit-itsybitsy-esp32\">Adafruit ItsyBitsy ESP32</a></li></ul><h2 id=\"purchase\">Purchase</h2><ul>  <li><a href=\"https://www.adafruit.com/product/5889\">Adafruit</a></li></ul>"
     },
     {
+        "board_id": "adafruit_itsybitsy_nrf52840_zephyr",
+        "title": "ItsyBitsy nRF52840 Express (Zephyr) Download",
+        "name": "ItsyBitsy nRF52840 Express (Zephyr)",
+        "board_url": [
+            "https://www.adafruit.com/product/4481"
+        ],
+        "board_image": "itsybitsy_nrf52840_express.jpg",
+        "date_added": "2026-12-21",
+        "family": "zephyr",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+            "Bluetooth/BTLE",
+            "Breadboard-Friendly",
+            "OSHWA Certified"
+        ],
+        "url_path": "/board/adafruit_itsybitsy_nrf52840_zephyr/",
+        "description": "<p>The ItsyBitsy nRF52840 Express is a compact, breadboard-friendly board with native USB and Bluetooth Low Energy.</p><p>This download uses the Zephyr port of CircuitPython. For the standard build, see the <a href=\"/board/itsybitsy_nrf52840_express/\">ItsyBitsy nRF52840 Express download page</a>.</p>"
+    },
+    {
         "board_id": "adafruit_itsybitsy_rp2040",
         "title": "ItsyBitsy RP2040 Download",
         "name": "ItsyBitsy RP2040",
@@ -1097,6 +1143,25 @@
         "description": "<p>This board is designed to be a thin, bluetooth-enabled driver board for our <a href=\"https://www.adafruit.com/product/5210\">Adafruit LED Glasses</a> RGB LED matrix. That said, it’s a perfectly good stand-alone development board for the Nordic nRF52840 chipset, with a very slim design, optional LiPo battery support, a few sensors, and a Stemma QT port for adding other devices or sensors with I2C plug-and-play.</p><p>The driver <em>looks</em> a little like a Feather but it does not have any breakout pins to keep it very compact. If you need access to GPIO pins, we recommend an <a href=\"https://www.adafruit.com/product/4481\">nRF52840 ItsyBitsy</a>, <a href=\"https://www.adafruit.com/product/4062\">nRF52840 Feather</a> or <a href=\"https://www.adafruit.com/product/4516\">Feather Sense</a>.</p><p>In exchange for GPIO outputs, we added some sensors on instead: each board <a href=\"https://www.adafruit.com/product/2809\">comes with a LIS3DH triple-axis accelerometer</a> that can be used for motion and orientation sensing, <a href=\"https://www.adafruit.com/product/3492\">and a PDM digital microphone</a> for audio sensing. To add more sensors or connect to the LED Glasses front panel, there’s a <a href=\"https://www.adafruit.com/category/1018\">STEMMA QT connector for plug-and-play I2C support</a>.</p><p>Unlike our Itsy/Feather boards, this driver also comes with a proper on/off switch which will cut power to the microcontroller and external sensors. There’s optional LiPo charge support because we think that many folks will want to power this board with AAA or coin cell batteries. If you’d like to enable LiPo charging, short the jumper on the back and then make sure to only use 4.2 V/3.7 V rechargeable batteries in the battery port.</p><p>The nRF52840 is a lovely Bluetooth LE microcontroller, with good support in both Arduino and CircuitPython. It feathers a Cortex M4 processor with 1 MB of FLASH and 256 KB of SRAM. Best of all, it’s got that native USB! Finally, no need for a separate USB serial chip like CP2104 or FT232. Serial is handled as a USB CDC descriptor, and the chip can act like a keyboard, mouse, MIDI device or even disk drive. <a href=\"https://github.com/adafruit/Adafruit_TinyUSB_Arduino\">This chip has TinyUSB support</a> - that means you can use it with Arduino as a native USB device and act as UART (CDC), HID, Mass Storage, MIDI and more!</p><h2 id=\"technical-details\">Technical details</h2><ul>  <li>ARM Cortex M4F (with HW floating point acceleration) running at 64 MHz</li>  <li>1 MB flash and 256 KB SRAM</li>  <li>Bluetooth Low Energy compatible 2.4GHz radio (Details available in the <a href=\"https://www.nordicsemi.com/Products/Low-power-short-range-wireless/nRF52840\">nRF52840</a> product specification)</li>  <li>FCC/IC/TELEC certified module with up to +8 dBm output power</li>  <li>2 MB external QSPI flash for CircuitPython file storage</li>  <li>Built in LIS3DH accelerometer and PDM microphone</li>  <li>Red LED for general purpose blinking, plus a tiny NeoPixel for colorful feedback</li>  <li><a href=\"https://www.adafruit.com/category/1018\">STEMMA QT connector for plug-and-play I2C support</a>.</li>  <li>JST PH 2-pin battery port with optional LiPoly charger</li>  <li>4 mounting holes/slots</li>  <li>Reset button and User button</li>  <li>Native USB supported by every OS - can be used in Arduino or CircuitPython as USB serial console, Keyboard/Mouse HID, even a little disk drive for storing Python scripts.</li>  <li>Can be used with Arduino IDE or CircuitPython</li>  <li>Comes pre-loaded with the <a href=\"https://learn.adafruit.com/adafruit-metro-m0-express-designed-for-circuitpython/uf2-bootloader\">UF2 bootloader</a>, which looks like a USB storage key. Simply drag firmware on to program, no special tools or drivers needed! It can be used to load up CircuitPython or Arduino IDE</li></ul><p>For developers, we pre-programed the chip with our UF2 bootloader, which can use either command line UART programming with nrfutil (we use this for Arduino) or drag-n-drop mass storage, for CircuitPython installation and also because mass-storage-drive bootloaders make updating firmware so easy. Want to program the chip directly? You can use our command line tools with your favorite editor and toolchain. If you want to use an SWD programmer/debugger (for even more advanced usage), we have broken out the SWD pads for easy soldering.</p><h2 id=\"purchase\">Purchase</h2><ul>  <li><a href=\"https://www.adafruit.com/product/5217\">Adafruit</a></li></ul>"
     },
     {
+        "board_id": "adafruit_light_path_menorah",
+        "title": "Light Path Menorah Download",
+        "name": "Light Path Menorah",
+        "board_url": [
+            "https://github.com/adafruit/circuitpython/pull/12039"
+        ],
+        "board_image": "adafruit_light_path_menorah.jpg",
+        "date_added": "2026-12-21",
+        "family": "rp2040",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+            "STEMMA QT/QWIIC"
+        ],
+        "url_path": "/board/adafruit_light_path_menorah/",
+        "description": "<p>The Light Path Menorah is an RP2040 board with 4 MiB of flash, two mirrored chains of 76 NeoPixels, and buttons for choosing the night and scene. It also has battery voltage monitoring and a STEMMA QT connector.</p><p>Prototype photograph by Limor Fried, resized and padded for this site. <a href=\"https://github.com/adafruit/circuitpython/pull/12039#issuecomment-7425025455\">Source</a></p>"
+    },
+    {
         "board_id": "adafruit_macropad_rp2040",
         "title": "MacroPad RP2040 Download",
         "name": "MacroPad RP2040",
@@ -1117,6 +1182,28 @@
         ],
         "url_path": "/board/adafruit_macropad_rp2040/",
         "description": "<p>Strap yourself in, we’re launching in T-minus 10 seconds…Destination? A new Class M planet called MACROPAD! M here, stands for Microcontroller because this 3x4 keyboard controller features technology from the Raspberry Pi sector: say hello to the RP2040. It’s speedy little microcontroller with lots of GPIO pins and a 64 times more RAM than the Apollo Guidance Computer. We added 8 MB of flash memory for plenty of storage.</p><p>Get ready to upgrade your desk’s mission control station with a CircuitPython or Arduino powered Macropad - complete with 12 buttons, OLED display, speaker and rotary encoder. Customize it for your spacecraft to help guide you through the great reaches of the unknown. (Or just have it type out your favorite emojis.)</p><p>Each of the 12 sockets can accept a Cherry MX-compatible key switch. No soldering required, just snap it in! Use any key switch you like - but we recommend ones with slots that will allow the matching twelve NeoPixels underneath to shine through.</p><p>This space-ship is also fitted with a 128x64 monochome OLED for a crisp heads-up display that can be used in Arduino or CircuitPython to display keymaps, stats, computer performance, etc. There’s also a rotary encoder with push-button soldered in. Twist and turn it or push to change volume or monitor brightness or scroll: whatever you like! A tiny speaker can give audio feedback or play fun bleepy tunes.</p><p>Want to add more hardware? No worries - <a href=\"https://www.adafruit.com/category/1018\">a STEMMA QT port on the side lets you connect any I2C add-on peripherals from the massive STEMMA QT / Qwiic family of plug in boards</a>.</p><p>This macropad was originally designed to be programmed in Arduino or CircuitPython, but you can also use <a href=\"https://config.qmk.fm/#/adafruit/macropad/LAYOUT\">QMK</a> or <a href=\"https://github.com/KMKfw/kmk_firmware\">KMK</a> firmware if you prefer!</p><h2 id=\"technical-details\">Technical details</h2><ul>  <li><strong>Raspberry Pi RP2040 Chip + 8MB Flash memory</strong> - Dual core Cortex M0+ at ~130MHz with 264 KB or RAM. Runs CircuitPython, Arduino or MicroPython with ease and lots of space for development code and files</li>  <li><strong>USB C Connector for Power/Data</strong> - of course this can act as an HID device but also can be MIDI, UART, etc.</li>  <li><strong>3x4 Mechanical key switch sockets</strong> - accepts any Cherry MX-compatible switches. Individually tied to GPIO pins (not matrix wired)</li>  <li><strong>One NeoPixel RGB LED per switch</strong>, on north side</li>  <li><strong>Rotary encoder</strong>, 20 detents per rotation, with push-switch on GPIO pin. Push switch is also used for entering bootloader mode when held down on power-up or reset.</li>  <li><strong>128x64 SH1106 Monochrome OLED display</strong> - On high speed hardware SPI port for quick updates</li>  <li><strong>8 mm Speaker/Buzzer</strong> - With Class D amplifier and RC filter, can be used to make simple beeps and sounds effects.</li>  <li><strong>STEMMA QT Connector</strong> - Allows adding any I2C sensors/displays/devices with plug-and-play cables.</li>  <li><strong>Reset button -</strong> On the side, for quick restarting of code</li>  <li><strong>Four M3 mounting bosses</strong> - Make custom enclosures easily</li></ul><h2 id=\"purchase\">Purchase</h2><ul>  <li><a href=\"https://www.adafruit.com/product/5128\">Adafruit</a></li></ul>"
+    },
+    {
+        "board_id": "adafruit_macropad_rp2040_zephyr",
+        "title": "MacroPad RP2040 (Zephyr) Download",
+        "name": "MacroPad RP2040 (Zephyr)",
+        "board_url": [
+            "https://www.adafruit.com/product/5128",
+            "https://www.adafruit.com/product/5100"
+        ],
+        "board_image": "adafruit_macropad_rp2040.jpg",
+        "date_added": "2026-12-21",
+        "family": "zephyr",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+            "USB-C",
+            "STEMMA QT/QWIIC",
+            "OSHWA Certified"
+        ],
+        "url_path": "/board/adafruit_macropad_rp2040_zephyr/",
+        "description": "<p>The MacroPad RP2040 has 12 keys, a rotary encoder, an OLED display, and a NeoPixel under each key.</p><p>This download uses the Zephyr port of CircuitPython. For the standard build, see the <a href=\"/board/adafruit_macropad_rp2040/\">MacroPad RP2040 download page</a>.</p>"
     },
     {
         "board_id": "adafruit_magtag_2.9_grayscale",
@@ -1168,6 +1255,46 @@
         ],
         "url_path": "/board/adafruit_matrixportal_s3/",
         "description": "<p>Folks love our <a href=\"https://www.adafruit.com/category/327\">wide selection of RGB matrices</a> and accessories for making custom colorful LED displays… and our RGB Matrix Shields and FeatherWings can be quickly soldered together to make the wiring much easier. But what if we made it <em>even easier</em> than that? <strong>Like, no solder, no wiring, just instant plug-and-play?</strong> Dream no more - with the <strong>Adafruit Matrix Portal S3 add-on for RGB Matrices</strong>, there’s never been an easier way to create powerful Internet-connected LED displays.</p><p>You can plug directly into the back of <a href=\"https://www.adafruit.com/category/327\">any HUB-75 compatible display (all the ones we stock will work) from 16x32 up to 64x64</a> or use the stock 2x8 IDC cables to plug into the front. Use the included screws to attach the power cable to the power plugs with a common screwdriver, then power it with any USB C power supply. Chain dozens of displays for long stretches, or you can panelize them in a grid for bigger displays. For larger projects, power the matrices with a separate 5V power adapter.</p><p>Then code up your project in <a href=\"https://learn.adafruit.com/rgb-led-matrices-matrix-panels-with-circuitpython\">CircuitPython</a> or <a href=\"https://learn.adafruit.com/adafruit-protomatter-rgb-matrix-library\">Arduino</a>, our Protomatter matrix library works great on the ESP32-S3 chipset, knowing that you’ve got the wiring and level shifting all handled. Here’s what you get:</p><ul>  <li><strong>ESP32-S3 processor</strong>, 8 MB flash, 2 MB of SRAM, with full Arduino or CircuitPython support</li>  <li><strong>WiFi and Bluetooth LE</strong> baked right in, full Arduino support. CircuitPython only supports WiFi at this time, not BLE on the S3 chip.</li>  <li><strong>USB Type C</strong> connector for data and power connectivity</li>  <li><a href=\"https://www.adafruit.com/category/620\"><strong>I2C STEMMA QT connector</strong> for plug-n-play use of any of our STEMMA QT devices or sensors</a> can also be used with <a href=\"https://www.adafruit.com/product/4528\">any Grove I2C devices using this adapter cable</a></li>  <li><strong>JST 3-pin connector</strong> that also has analog input <a href=\"https://www.adafruit.com/search?q=jst+2mm\">for quick connection with any JST PH 2.0mm pitch cable</a>.</li>  <li><strong>LIS3DH accelerometer</strong> for digital sand projects or detecting taps/orientation.</li>  <li><strong>GPIO breakout strip -</strong> has reset, boot selection, TX debug output, and 6 GPIO including 4 analog inputs with PWM, SPI, or I2S support for adding other hardware.</li>  <li><strong>Address E line jumper</strong> for use with 64x64 matrices (check your matrix to see which pin is used for address E, we default to pin 8</li>  <li><strong>Two user interface buttons</strong> + one reset button</li>  <li><strong>Indicator NeoPixel</strong> and red LED</li>  <li><strong>Green power indicator LEDs</strong> for both 3V and 5V power</li>  <li><strong>2x10 socket connector</strong> fits snugly into 2x8 HUB75 ports without worrying about ‘off by one’ errors</li>  <li><strong>2x8 IDC plug connector</strong> works with standard cables that come with matrices.</li></ul><p>The Matrix Portal uses an Espressif ESP32-S3 Wi-Fi+BLE chipset, and has dropped the SAMD51 from the original Matrix Portal due to silicon shortages. But turns out the S3 is really great at doing all the work of the original all on its own:</p><ul>  <li>The S3 has a parallel output drive peripheral which means that controlling the matrix is done without bitbanging.</li>  <li>The S3 has two cores so one can be dedicated to WiFi networking or matrix control while the other runs your code.</li>  <li>With native USB, its easy to have it act like a keyboard, or mouse, or MIDI device and it also has plenty of I2C, SPI, I2S, UART and analog inputs.</li>  <li>Lots of memory: 8MB of Flash means plenty of space for code, files, GIFs and more. 2MB of PSRAM means you can read and parse a lot of IoT data and still have plenty of RAM for the matrix display buffers.</li>  <li>The only real thing missing from the original Matrix Portal is the S3 does not have an analog output DAC pin, we recommend an I2S amplifier for audio instead.</li></ul><p>Comes with one fully programmed and assembled MatrixPortal, preprogrammed with a basic display demo for 32x64 LED matrices.</p><h2 id=\"purchase\">Purchase:</h2><ul>  <li><a href=\"https://www.adafruit.com/product/5778\">Adafruit</a></li></ul>"
+    },
+    {
+        "board_id": "adafruit_metro_ch32v407_zephyr",
+        "title": "Metro CH32V407 (Zephyr) Download",
+        "name": "Metro CH32V407 (Zephyr)",
+        "board_url": [
+            "https://github.com/adafruit/zephyr/blob/fa903d117db7af6902c7c7162774360530233c35/boards/adafruit/metro_ch32v4x7/doc/adafruit_metro_ch32v407.rst"
+        ],
+        "board_image": "adafruit_metro_ch32v407_zephyr.jpg",
+        "date_added": "2026-12-21",
+        "family": "zephyr",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+            "Arduino Shield Compatible",
+            "USB-C"
+        ],
+        "url_path": "/board/adafruit_metro_ch32v407_zephyr/",
+        "description": "<p>The Metro CH32V407 is a USB-C development board with a 200 MHz RISC-V microcontroller, 200 KB of RAM, 4 MB of SPI flash, and Arduino-style headers.</p><p>For a board with Adaboot installed, double-tap Reset to open the <code class=\"language-plaintext highlighter-rouge\">ADABOOT</code> drive, then copy the UF2 for this model.</p><p>Photograph of the Rev A prototype during NeoPixel testing, by Mikey Sklar. <a href=\"https://github.com/adafruit/circuitpython/pull/12110#issuecomment-7823258073\">Source</a></p>"
+    },
+    {
+        "board_id": "adafruit_metro_ch32v467_zephyr",
+        "title": "Metro CH32V467 (Zephyr) Download",
+        "name": "Metro CH32V467 (Zephyr)",
+        "board_url": [
+            "https://github.com/adafruit/zephyr/blob/fa903d117db7af6902c7c7162774360530233c35/boards/adafruit/metro_ch32v4x7/doc/adafruit_metro_ch32v467.rst"
+        ],
+        "board_image": "unknown.jpg",
+        "date_added": "2026-12-21",
+        "family": "zephyr",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+            "Arduino Shield Compatible",
+            "USB-C"
+        ],
+        "url_path": "/board/adafruit_metro_ch32v467_zephyr/",
+        "description": "<p>The Metro CH32V467 is a USB-C development board with a 200 MHz RISC-V microcontroller, 200 KB of RAM, 4 MB of SPI flash, and Arduino-style headers.</p><p>For a board with Adaboot installed, double-tap Reset to open the <code class=\"language-plaintext highlighter-rouge\">ADABOOT</code> drive, then copy the UF2 for this model.</p>"
     },
     {
         "board_id": "adafruit_metro_esp32p4",
@@ -1262,6 +1389,50 @@
         ],
         "url_path": "/board/adafruit_metro_m7_1011_sd/",
         "description": "<p>Your favorite electronics companies have collaborated to make the fastest Metro ever! For this new product, DigiKey, NXP and Adafruit all contributed the stuff they know best: shipping parts fast (DigiKey), designing microcontrollers (NXP) and crafting great products with tutorials (that’s us, Adafruit!)</p><p>We teamed up to present to you the <strong>Adafruit Metro M7 with microSD</strong>! An NXP iMX RT1011 microcontroller powers this board with a 500 MHz ARM Cortex M7 processor. There’s 8 MB of execute-in-place QSPI for firmware + disk storage and 128KB of SRAM in-chip. Arduino-compatible headers make using any ‘shield’ daughterboard easy. And, as you can expect, there’s a micro SD card slot wired up right on board so that you can read files or data log easily to removable, wear-leveled storage.</p><p>The iMX series of chips is the fastest microcontrollers around, with a Cortex M7 processor that is more powerful than the M0 or M4, and clock speeds of 500MHz+. For pure performance, there’s nothing better! This chip family is well known for being featured in the Teensy 4 dev board series. Now we have a Metro-shaped board so you can use many Arduino shields, that is fully open source so you can adapt the design to create your own custom layouts, and a USB drag-n-drop bootloader plus CircuitPython support for easy development. Beginners and experts alike will enjoy the combination of low cost, roomy memory and storage, and no-soldering quick start.</p><p>Please note that this board does <em>not</em> have Arduino or Platform.io support. You can program it with CircuitPython, a fast-to-start embedded version of the popular Python programming language, or with <a href=\"https://www.nxp.com/design/software/development-software/mcuxpresso-software-and-tools-/mcuxpresso-integrated-development-environment-ide:MCUXpresso-IDE\">MCU Xpresso IDE for C/C++ advanced embedded development</a>.</p><p><strong>Features:</strong></p><ul>  <li><strong>NXP iMX RT1011 processor</strong> - ARM Cortex M7 processor running at 500 MHz, with 128KB SRAM and high-speed USB!</li>  <li><strong>Micro SD Card Slot -</strong> For audio files, images, scripts, or data logging. Uses SPI port and a chip select pin</li>  <li><strong>8MB of QSPI XIP Flash</strong></li>  <li><strong>Power options</strong> - 6-12VDC barrel jack <strong>or</strong> USB type C</li>  <li><strong>Arduino-UNO-shape</strong> so shields can plug in</li>  <li><strong>Reset</strong> button - Click to restart, double-click to enter UF2 bootloader</li>  <li><strong>Boot-mode switches</strong> to get into the ROM bootloader (you can always reload code over USB if TinyUF2 gets corrupted somehow)</li>  <li><strong>SWD connector</strong> for advanced debugging access.</li>  <li><strong>On/Off switch</strong></li>  <li><strong>STEMMA QT</strong> connector for I2C devices</li>  <li><strong>On/User</strong> LEDs + status <strong>NeoPixel</strong></li>  <li><strong>Works with CircuitPython!</strong></li></ul><h2 id=\"purchase\">Purchase</h2><ul>  <li><a href=\"https://www.adafruit.com/product/5600\">Adafruit</a></li></ul>"
+    },
+    {
+        "board_id": "adafruit_metro_m7_airlift_zephyr",
+        "title": "Metro M7 with AirLift (Zephyr) Download",
+        "name": "Metro M7 with AirLift (Zephyr)",
+        "board_url": [
+            "https://www.adafruit.com/product/4950"
+        ],
+        "board_image": "metro_m7_1011.jpg",
+        "date_added": "2026-12-21",
+        "family": "zephyr",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+            "STEMMA QT/QWIIC",
+            "USB-C",
+            "Arduino Shield Compatible",
+            "OSHWA Certified"
+        ],
+        "url_path": "/board/adafruit_metro_m7_airlift_zephyr/",
+        "description": "<p>This build targets the Metro M7 hardware with the AirLift coprocessor. CircuitPython 11.0.1 on Zephyr runs without AirLift Wi-Fi.</p><p>This download uses the Zephyr port of CircuitPython. For the standard build, see the <a href=\"/board/metro_m7_1011/\">Metro M7 with AirLift download page</a>.</p>"
+    },
+    {
+        "board_id": "adafruit_metro_m7_zephyr",
+        "title": "Metro M7 with microSD (Zephyr) Download",
+        "name": "Metro M7 with microSD (Zephyr)",
+        "board_url": [
+            "https://www.adafruit.com/product/5600"
+        ],
+        "board_image": "adafruit_metro_m7_1011_sd.jpg",
+        "date_added": "2026-12-21",
+        "family": "zephyr",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+            "STEMMA QT/QWIIC",
+            "USB-C",
+            "Arduino Shield Compatible",
+            "OSHWA Certified"
+        ],
+        "url_path": "/board/adafruit_metro_m7_zephyr/",
+        "description": "<p>This build targets the Metro M7 hardware with the microSD slot and i.MX RT1011 processor.</p><p>This download uses the Zephyr port of CircuitPython. For the standard build, see the <a href=\"/board/adafruit_metro_m7_1011_sd/\">Metro M7 with microSD download page</a>.</p>"
     },
     {
         "board_id": "adafruit_metro_rp2040",
@@ -4792,6 +4963,27 @@
         "description": "<p>The ESP32-S3-DevKitC-1 is an entry-level development board equipped with ESP32-S3-WROOM-2, a general-purpose Wi-Fi + Bluetooth LE MCU module that integrates complete Wi-Fi and Bluetooth LE functions. <strong>This version is equipped with the ESP32-S3-WROOM-2 (PCB antenna) with 32MB Flash and 8MB PSRAM.</strong></p><p>Most of the I/O pins on the module are broken out to the pin headers on both sides of this board for easy interfacing. Developers can either connect peripherals with jumper wires or mount ESP32-S3-DevKitC-1 on a breadboard. We particularly like that there’s a debug UART/USB port and a separate native USB port, so you can upload/debug/USB all at once.</p><p>At the core of the modules is an ESP32-S3R8V, an Xtensa® 32-bit LX7 CPU that operates at up to 240 MHz. You can power off the CPU and make use of the low-power co-processor to constantly monitor the peripherals for changes or crossing of thresholds. ESP32-S3 integrates a rich set of peripherals including SPI, LCD, Camera interface, UART, I2C, I2S, remote control, pulse counter, LED PWM, USB Serial/JTAG controller, MCPWM, SDIO host, GDMA, TWAI® controller (compatible with ISO 11898-1), ADC, touch sensor, temperature sensor, timers, and watchdogs, as well as up to 45 GPIOs. It also includes a full-speed USB 1.1 On-The-Go (OTG) interface to enable USB communication</p><p>There are three mutually exclusive ways to provide power to the board:</p><ul>  <li>USB-to-UART Port and ESP32-S3 USB Port (either one or both), default power supply (recommended)</li>  <li>5V and G (GND) pins</li>  <li>3v3 and G (GND) pins</li></ul><p><strong>Components:</strong></p><ul>  <li><strong>ESP32-S3-WROOM-2</strong>: ESP32-S3-WROOM-1 is a powerful, generic Wi-Fi + Bluetooth LE MCU module that has a rich set of peripherals. It provides acceleration for neural network computing and signal processing workloads. ESP32-S3-WROOM-2 comes with a PCB antenna.</li>  <li><strong>5V to 3.3V LDO</strong>: Power regulator that converts a 5V supply into a 3.3V output.</li>  <li><strong>Pin Headers</strong>: All available GPIO pins (except for the SPI bus for flash) are broken out to the pin headers on the board for easy interfacing and programming. For details, please see <a href=\"https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/hw-reference/esp32s3/user-guide-devkitc-1.html#user-guide-s3-devkitc-1-v1-header-blocks\">Header Block</a>.</li>  <li><strong>USB-to-UART Port</strong>: A Micro-USB port used for power supply to the board, for flashing applications to the chip, as well as for communication with the chip via the on-board USB-to-UART bridge.</li>  <li><strong>Native ESP32-S3 USB Port</strong>: ESP32-S3 full-speed USB OTG interface, compliant with the USB 1.1 specification. The interface is used for power supply to the board, for flashing applications to the chip, for communication with the chip using USB 1.1 protocols, as well as for JTAG debugging.</li>  <li><strong>Boot Button</strong>: Download button. Holding down <strong>Boot</strong> and then pressing <strong>Reset</strong> initiates Firmware Download mode for downloading firmware through the serial port.</li>  <li><strong>Reset Button</strong></li>  <li><strong>USB-to-UART Bridge:</strong> Single USB-to-UART bridge chip provides transfer rates up to 3 Mbps.</li>  <li><strong>RGB LED</strong>: Addressable RGB LED, driven by GPIO48.</li>  <li><strong>3.3V Power On LED</strong>: Turns on when the USB power is connected to the board.</li></ul><h2 id=\"availability\">Availability</h2><p>The ESP32-S3-WROOM-2-N32R8V module is End of Life, superseded by the ESP32-S3-WROOM-2-N32R16V. See Table 1-1 of the <a href=\"https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf\">ESP32-S3-WROOM-2 datasheet</a>.</p><p>Adafruit product 5364 is the N32R16V, not this board. See <a href=\"/board/espressif_esp32s3_devkitc_1_n32r16/\">ESP32-S3-DevKitC-1-N32R16</a>.</p>"
     },
     {
+        "board_id": "espressif_esp32s3_devkitc_1_n32r8_v1_1",
+        "title": "ESP32-S3-DevKitC-1-N32R8 v1.1 Download",
+        "name": "ESP32-S3-DevKitC-1-N32R8 v1.1",
+        "board_url": [
+            "https://documentation.espressif.com/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+        ],
+        "board_image": "espressif_esp32s3_devkitc_1.jpg",
+        "date_added": "2026-12-21",
+        "family": "esp32s3",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+            "Wi-Fi",
+            "Bluetooth/BTLE",
+            "Breadboard-Friendly"
+        ],
+        "url_path": "/board/espressif_esp32s3_devkitc_1_n32r8_v1_1/",
+        "description": "<p>This build is for the v1.1 ESP32-S3-DevKitC-1 with an ESP32-S3-WROOM-2-N32R8V module, 32 MB of flash, and 8 MB of PSRAM. Revision v1.1 connects the onboard RGB LED to GPIO38. The <a href=\"/board/espressif_esp32s3_devkitc_1_n32r8/\">original revision</a> uses GPIO48.</p>"
+    },
+    {
         "board_id": "espressif_esp32s3_devkitc_1_n8",
         "title": "ESP32-S3-DevKitC-1-N8 Download",
         "name": "ESP32-S3-DevKitC-1-N8",
@@ -5632,6 +5824,24 @@
         "description": "<p>Only 13mm long, <strong>Fomu</strong> really puts the <em>micro</em> in microprocessor. Fomu is a fully open-source, programmable FPGA device that sits inside a USB Type-A port. It has four buttons, an RGB LED, and an FPGA that is compatible with a fully open source chain and capable of running a RISC-V core. Fomu comes in a custom plastic enclosure that slots perfectly into a USB port.</p><p>Fomu:</p><ul>  <li><strong>has Python</strong>    <ul>      <li>With 128 kilobytes of RAM and a large amount of storage, Fomu is powerful enough to run Python natively. And since it lives in your USB port, installation is super simple. FPGAs are complicated, but the latest Python tools make it easy to use Fomu without any specialized training.</li>    </ul>  </li>  <li><strong>runs RISC-V</strong>    <ul>      <li>Underneath the Python interpreter lies a RISC-V softcore running on the FPGA fabric. RISC-V is an up-and-coming processor architecture that is poised to take over everything from deeply-embedded chips to high-performance computing. Fomu’s RISC-V softcore is a great introduction to the processor architecture of the future.</li>    </ul>  </li>  <li><strong>is an FPGA</strong>    <ul>      <li>An FPGA is a piece of reconfigurable silicon. The default Fomu firmware exposes a USB bootloader running a RISC-V softcore, but you can load whatever you want. Softcores are also available for LM32 and OpenRISC. You can practice adding instructions to the CPU, or add new blocks such as LED blink patterns or better captouch hardware blocks.</li>    </ul>  </li>  <li><strong>is entirely open</strong>    <ul>      <li>Developing with Fomu is incredibly easy: just load code via USB and go. Whether you’re writing RISC-V code, Python code, or HDL, it’s all uploaded to Fomu in the same way. The ICE40UP5K FPGA is supported with a fully open toolchain, meaning you can start development without creating an account, signing an NDA, or downloading a multi-gigabyte installer.An FPGA is an Array of Gates that is Field-Programmable. When you buy a chip such as a CPU, the logic cells are all fixed in place. A CPU can run any amount of code, but if you want to do anything exotic you need to create software and, depending on what you want to do, that software can be very slow.</li>    </ul>  </li></ul><p>For example, many embedded projects use WS2812 LEDs such as <a href=\"https://www.adafruit.com/?q=WS2812\">NeoPixels</a> that require a specialized timing signal. A CPU can generate this signal in software, but it can’t do anything in the background while talking to the light. If the string of LEDs is very long, then the CPU wastes a lot of time and power generating the signal.</p><p>With an FPGA, it becomes possible to create an “LED driver” that allows the CPU to keep running while a hardware component handles the timing. The CPU could do other work, or could put itself in a low power state.</p><p>In fact, the “CPU” in the FPGA is created from a hardware description language, meaning it can be modified or swapped out. If you wanted, you could create a brand-new CPU instruction. Do you want to have fast 64-bit multiplies? Or maybe you want a way to get random numbers easily? With Fomu and its FPGA, you have the source code to the CPU itself.</p><h2 id=\"purchase\">Purchase</h2><ul>  <li><a href=\"https://www.adafruit.com/product/4332\">Adafruit</a></li></ul>"
     },
     {
+        "board_id": "framework_inputmodule",
+        "title": "Framework Laptop 16 Input Module Download",
+        "name": "Framework Laptop 16 Input Module",
+        "board_url": [
+            "https://github.com/FrameworkComputer/Framework-Laptop-16#input-modules"
+        ],
+        "board_image": "framework_inputmodule.jpg",
+        "date_added": "2026-12-21",
+        "family": "rp2040",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+        ],
+        "url_path": "/board/framework_inputmodule/",
+        "description": "<p>This build is for RP2040-based Framework Laptop 16 Input Modules. It includes pin names for the keyboard, macropad, numpad, and LED Matrix. The build was tested with the keyboard, macropad, and LED Matrix.</p><p>Photograph by Framework Computer Inc., resized and padded for this site. <a href=\"https://github.com/FrameworkComputer/InputModules/blob/main/README.md\">Source</a> · <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></p>"
+    },
+    {
         "board_id": "franzininho_wifi_wroom",
         "title": "Franzininho WiFi Wrover Download",
         "name": "Franzininho WiFi Wroom",
@@ -5670,6 +5880,30 @@
         ],
         "url_path": "/board/franzininho_wifi_wrover/",
         "description": "<p>Franzininho WiFi Board is a development board to evaluate ESP32-S2 Modules (Wroom and Wrover) and develop the new generation of Franzininho Boards. The Franzininho project was created to develop skills in people in the areas of electronics and programming, through activities in the DIY format and in conjunction with maker culture in Brazil.</p><p>As there are not many boards on the Brazilian market with ESP32-S2, we developed Franzininho WiFi to serve as the ESP32-S2 development platform and help us evaluate and validate applications with this SoC.</p><p>This version comes with <strong>ESP32-S2 Wrover module</strong>.</p><p><strong>Features:</strong></p><ul>  <li>ESP32-S2 Wrover:    <ul>      <li>Xtensa®single-core32-bit LX7 microprocessor, up to 240 MHz</li>      <li>128 KB ROM</li>      <li>320 KB SRAM</li>      <li>16 KB SRAM in RTC</li>      <li>2 MB (8 Mbit) PSRAM</li>      <li>WiFi 802.11 b/g/n</li>    </ul>  </li>  <li>Interfaces: GPIO, SPI, LCD, UART, I2C, I2S, Camera interface, IR, pulse counter, LED PWM, TWAI(compatible with ISO 11898-1), USB 1.1OTG, ADC, DAC, touch sensor, temperature sensor.</li>  <li>USB Type-A Male</li>  <li>RGB LED (WS2812) (GPIO 18)</li>  <li>40 pin broken out to 2x20 2.54mm header pins(36 GPIO) - Breadboard Friendly</li>  <li>Reset and DFU (BOOT0) buttons to get into the ROM bootloader (which is a USB serial port so you don’t need a separate cable!)</li>  <li>Serial debug pins ( TX and RX, for checking the hardware serial debug console)JTAG pads for advanced debugging access.</li>  <li>3.3 V Power On LED</li>  <li>3.3 V Regulator</li>  <li>Power:    <ul>      <li>Micro USB port (default power supply)</li>      <li>5V and GND header pins</li>      <li>3V3 and GND header pins</li>    </ul>  </li>  <li>Dimensions: 72 mm x 30 mm</li>  <li>Works with ESP-IDF or CircuitPython</li></ul><h2 id=\"purchase\">Purchase</h2><p>Add any links to purchase the board</p><ul>  <li><a href=\"https://franzininho.com.br/\">Franzininho (BRAZIL)</a></li></ul>"
+    },
+    {
+        "board_id": "freenove_esp32_display_3_5",
+        "title": "Freenove ESP32 Display 3.5-inch Download",
+        "name": "Freenove ESP32 Display 3.5-inch",
+        "board_url": [
+            "https://store.freenove.com/products/fnk0103?variant=44725295743174",
+            "https://docs.freenove.com/projects/fnk0103/en/latest/fnk0103/codes/tutorial/Freenove_ESP32_Display.html#freenove-esp32-display-models"
+        ],
+        "board_image": "freenove_esp32_display_3_5.jpg",
+        "date_added": "2026-12-21",
+        "family": "esp32",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+            "Battery Charging",
+            "Bluetooth/BTLE",
+            "Display",
+            "Speaker",
+            "Wi-Fi"
+        ],
+        "url_path": "/board/freenove_esp32_display_3_5/",
+        "description": "<p>This Freenove board combines an ESP32-WROOM-32E with 4 MB of flash and a 3.5-inch 480×320 resistive touchscreen. The board also has a microSD slot, a speaker, and LiPo charging. Install CircuitPython using the serial BIN download.</p><p>Photograph by Freenove, resized and padded for this site. <a href=\"https://docs.freenove.com/projects/fnk0103/en/latest/fnk0103/codes/tutorial/Freenove_ESP32_Display.html#freenove-esp32-display-models\">Source</a> · <a href=\"https://creativecommons.org/licenses/by-nc-sa/3.0/\">CC BY-NC-SA 3.0</a></p>"
     },
     {
         "board_id": "gb_m4",
@@ -6728,6 +6962,28 @@
         ],
         "url_path": "/board/lilygo_tembed_esp32s3/",
         "description": "<p>T-Embed is an IoT embedded panel designed for programmable development. ABS+PC material (optional translucent version) panel + circuit board integrated standardized design, providing product 3D drawings and reference design drawings. Easy design to embed on your product.</p><h2 id=\"features--specifications\">Features &amp; Specifications</h2><ul>  <li>ESP32-S3</li>  <li>Wi-Fi IEEE 802.11 b/g/n; Bluetooth 5, Bluetooth mesh</li>  <li>1.9-inch IPS color TFT LCD (320x170)</li>  <li>Rotary encoder + confirmation key in one</li>  <li>2.54 x 8pin GPIO interface</li></ul><h2 id=\"purchase\">Purchase</h2><ul>  <li><a href=\"https://www.aliexpress.us/item/3256804730566839.html\">AliExpress - LILYGO store</a></li></ul>"
+    },
+    {
+        "board_id": "lilygo_tkeyboard_s3",
+        "title": "T-Keyboard-S3 Download",
+        "name": "T-Keyboard-S3",
+        "board_url": [
+            "https://github.com/Xinyuan-LilyGO/T-Keyboard-S3"
+        ],
+        "board_image": "lilygo_tkeyboard_s3.jpg",
+        "date_added": "2026-12-21",
+        "family": "esp32s3",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+            "Bluetooth/BTLE",
+            "Display",
+            "USB-C",
+            "Wi-Fi"
+        ],
+        "url_path": "/board/lilygo_tkeyboard_s3/",
+        "description": "<p>The T-Keyboard-S3 is an ESP32-S3 keypad with four keys, four 128×128 LCDs, and four addressable RGB LEDs. It has 16 MB of flash and 8 MB of PSRAM. In CircuitPython, <code class=\"language-plaintext highlighter-rouge\">board.DISPLAY</code> refers to the first screen.</p><p>Photograph by LILYGO, resized and padded for this site. <a href=\"https://github.com/Xinyuan-LilyGO/T-Keyboard-S3#actual-product-image\">Source</a></p>"
     },
     {
         "board_id": "lilygo_tqt_pro_nopsram",
@@ -8440,6 +8696,26 @@
         "description": "<p>Peep dis! Have you always wanted to have another pair of eyes on the back of yourhead? Or outfit your costume with big beautiful orbs? The MONSTER M4SK is like theHallowing but twice as good, with two gorgeous 240x240 pixel IPS TFT displays, drivenby a 120MHZ Cortex M4 processor that can pump out those pixels super fast. You’ll getthe same quality display as our Raspberry Pi Eyes kit but without needing to totearound a full Linux computer</p><p>This unique design has the eyes at the same pupil-distance as a human (~63mm) but isdesigned so that the nose section can be broken apart with pliers/cutters and thenwired together with a 9-pin JST SH cable up to 100mm long so the eyes can bere-positioned or freely attached.</p><p>We wanted to make audio-effects easier so in addition to a class D audio amp, there’salso a stereo headphone jack that is connected to the two DACs on the chip. Use itwhen you want an externally sound amplifier box for big effects. For small portableeffects, the built-in amp can drive 8 ohm speakers up to 1 Watt.</p><p>On each side are JST-PH plugs for connecting external devices. The 3-pin JSTs connectto analog/timer pins on the SAMD51, so you can use them for sensors or GPIOdevices. The 4-pin JST connector connects to the I2C port and you can fit Groveconnectors in it for additional hardware support. For the PDM mic port, you can usethis cable to wire to a PDM mic.</p><p>There’s also plenty of sensors built in - light sensor, 3 tactile buttons, and acapacitive touch pad on the nose.</p><p>Speaking of that nose, the silkscreen is by the skillful Miss Monster, check out those fangs!</p><p>This is by far the cutest, creepiest and most incredible development board we’ve made so far!Gaze upon these features:</p><ul>  <li>ATSAMD51G19 Cortex M4 microcontroller running at 120MHz with 512KB Flash, 192KB RAM</li>  <li>8 MB QSPI flash for storing graphics and sound effects</li>  <li>Two 240x240 IPS TFT displays each on their own SPI bus</li>  <li>Beautiful silkscreen with a boop-able nose that is a capacitive touch pad</li>  <li>Lipoly battery charge circuit for portable use</li>  <li>Stereo headphone jack out, for sound effects via an amplifier</li>  <li>Mono speaker driver for smaller 8 ohm 1W speakers</li>  <li>One 4 pin STEMMA JST connector for I2C connection (also Grove compatible)</li>  <li>Two 3 pin STEMMA JST connectors with digital/analog/PWM for servos, sensors, etc</li>  <li>One 4 pin JST SH port for connecting an optional PDM microphone</li>  <li>Backlight controls</li>  <li>Three tactile buttons</li>  <li>Light sensor</li>  <li>On/Off Switch and reset button</li></ul><h2 id=\"tutorial\">Tutorial</h2><ul>  <li><a href=\"https://learn.adafruit.com/adafruit-monster-m4sk-eyes\">MONSTER M4SK Overview</a></li>  <li><a href=\"https://learn.adafruit.com/products/4343/guides\">Projects and Guides</a></li></ul><h2 id=\"purchase\">Purchase</h2><ul>  <li><a href=\"https://www.adafruit.com/product/4343\">Adafruit</a></li></ul>"
     },
     {
+        "board_id": "moonyard_equinox",
+        "title": "Equinox Download",
+        "name": "Equinox",
+        "board_url": [
+            "https://github.com/adafruit/circuitpython/tree/11.0.1/ports/raspberrypi/boards/moonyard_equinox"
+        ],
+        "board_image": "unknown.jpg",
+        "date_added": "2026-12-21",
+        "family": "rp2350",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+            "GPS",
+            "LoRa/Radio"
+        ],
+        "url_path": "/board/moonyard_equinox/",
+        "description": "<p>Equinox is an RP2350B development board with 16 MB of flash. The CircuitPython board definition names signals for environmental and motion sensors, an LLCC68 radio, and a GPS interface.</p>"
+    },
+    {
         "board_id": "morpheans_morphesp-240",
         "title": "MorphESP 240 Download",
         "name": "MorphESP 240",
@@ -8555,6 +8831,60 @@
         ],
         "url_path": "/board/native_native_sim_asan/",
         "description": "<p>This is an AddressSanitizer-enabled variant of the Zephyr native simulator used to test CircuitPython on a host computer. It is a development target, not firmware for a physical board, so it is hidden from the public downloads list.</p>"
+    },
+    {
+        "board_id": "native_native_sim_lfs",
+        "title": "Zephyr Native Simulator (LittleFS) Download",
+        "name": "Zephyr Native Simulator (LittleFS)",
+        "board_url": [
+            "https://docs.zephyrproject.org/latest/boards/native/native_sim/doc/index.html"
+        ],
+        "board_image": "unknown.jpg",
+        "date_added": "2026-12-21",
+        "family": "zephyr",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+        ],
+        "url_path": "/board/native_native_sim_lfs/",
+        "description": "<p>This CircuitPython build runs on a Linux host using Zephyr’s native simulator. It uses LittleFS for filesystem testing. Use it for development and testing.</p>"
+    },
+    {
+        "board_id": "native_native_sim_lvgl",
+        "title": "Zephyr Native Simulator (LVGL) Download",
+        "name": "Zephyr Native Simulator (LVGL)",
+        "board_url": [
+            "https://docs.zephyrproject.org/latest/boards/native/native_sim/doc/index.html"
+        ],
+        "board_image": "unknown.jpg",
+        "date_added": "2026-12-21",
+        "family": "zephyr",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+        ],
+        "url_path": "/board/native_native_sim_lvgl/",
+        "description": "<p>This CircuitPython build runs on a Linux host using Zephyr’s native simulator. It enables LVGL for display testing. Use it for development and testing.</p>"
+    },
+    {
+        "board_id": "native_native_sim_lvgl_asan",
+        "title": "Zephyr Native Simulator (LVGL with AddressSanitizer) Download",
+        "name": "Zephyr Native Simulator (LVGL with AddressSanitizer)",
+        "board_url": [
+            "https://docs.zephyrproject.org/latest/boards/native/native_sim/doc/index.html"
+        ],
+        "board_image": "unknown.jpg",
+        "date_added": "2026-12-21",
+        "family": "zephyr",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+        ],
+        "url_path": "/board/native_native_sim_lvgl_asan/",
+        "description": "<p>This CircuitPython build runs on a Linux host using Zephyr’s native simulator. It enables LVGL and AddressSanitizer for display and memory testing. Use it for development and testing.</p>"
     },
     {
         "board_id": "native_nrf5340bsim",
@@ -8988,6 +9318,24 @@
         ],
         "url_path": "/board/nxp_frdm_rw612/",
         "description": "<p>The FRDM-RW612 is a compact and scalable development board for rapid prototyping of the NXP RW61x series of Wi-Fi 6 + Bluetooth Low Energy + 802.15.4 tri-radio wireless MCUs. It features an RW612 Arm Cortex-M33 core running at 260 MHz with 1.2 MB of on-chip SRAM, 512 Mbit QSPI flash, and 64 Mbit QSPI pSRAM.</p><p>The board offers easy access to the MCU’s I/Os and peripherals through Arduino headers, FRDM expansion rows, Pmod and mikroBUS connectors. It includes an Ethernet PHY and RJ45 connector, two USB-C connectors, an on-board MCU-Link debugger with CMSIS-DAP, and a P3T1755 I3C temperature sensor. The Zephyr port of CircuitPython is currently in alpha.</p><h2 id=\"purchase\">Purchase</h2><ul>  <li><a href=\"https://www.nxp.com/design/design-center/development-boards-and-designs/FRDM-RW612\">NXP</a></li>  <li><a href=\"https://www.digikey.com/en/products/detail/nxp-usa-inc/FRDM-RW612/21695498\">Digi-Key</a></li>  <li><a href=\"https://www.mouser.com/ProductDetail/NXP-Semiconductors/FRDM-RW612\">Mouser</a></li></ul>"
+    },
+    {
+        "board_id": "nxp_mimxrt1010_evk",
+        "title": "MIMXRT1010-EVK (Zephyr) Download",
+        "name": "MIMXRT1010-EVK (Zephyr)",
+        "board_url": [
+            "https://www.nxp.com/design/development-boards/i.mx-evaluation-and-development-boards/i.mx-rt1010-evaluation-kit:MIMXRT1010-EVK"
+        ],
+        "board_image": "imxrt1010_evk.jpg",
+        "date_added": "2026-12-21",
+        "family": "zephyr",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+        ],
+        "url_path": "/board/nxp_mimxrt1010_evk/",
+        "description": "<p>The MIMXRT1010-EVK is an evaluation board for NXP’s i.MX RT1011 Cortex-M7 processor. The Zephyr HEX contains the Adaboot bootloader and CircuitPython for use with a programmer. Use the UF2 to update a board that already has a compatible Adaboot installation.</p><p>This download uses the Zephyr port of CircuitPython. For the standard build, see the <a href=\"/board/imxrt1010_evk/\">MIMXRT1010-EVK download page</a>.</p>"
     },
     {
         "board_id": "nxp_mimxrt1170_evk",
@@ -12768,6 +13116,24 @@
         ],
         "url_path": "/board/stringcar_m0_express/",
         "description": "<p>The Cedar Grove StringCar M0 Express is an ATSAMD21-based CircuitPython compatible board used to control a simple string car racer robot. The board is architecturally similar to the Adafruit Trinket M0 and ItsyBitsy M0 Express microcontroller boards with the addition of battery management and a DC motor controller. This board features JST connectors for the racer’s battery, motor output, and sensor input. LiPo battery management charge rate is 500mA. For sensor experimentation, a 3.3-volt Stemma-QT connection is available on-board. The micro-USB connector used for REPL operation, operational status data output, and battery charging. On-board flash memory size is 2MB.</p><p>The StringCar M0 Express board will not be sold. The GitHub repository will contain all design files and links for the BOM and the shared OSH Park project.</p><p>The string car racer is a simple one-motor robot that is suspended from a string using a pulley attached to the motor shaft. Its challenge is to race back and forth from one end of a taut string to the other. The fastest car wins. The controller board uses sensor switches to detect the ends of the string, calculate the string length, then control motor speed and braking to avoid string-end collisions.</p><p>The objective is to create a string car racer that can autonomously learn about its environment and adjust tradeoffs for speed and battery longevity. CircuitPython is used to easily add and interactively adjust performance features such as motor and battery efficiency, end-of-string collision avoidance, string length calculation, and predictive braking. Also, being able to watch its own battery status means that it’ll always return to the home end of the string when battery capacity begins to wane. Circuit Python also supports libraries that abstract string car functions, simplifying the primary code module to make it easier for novice programmers to get involved in customizing  string car racer operation.</p>"
+    },
+    {
+        "board_id": "studiolab_picoexpander",
+        "title": "StudioLab Pico Expander (Legacy) Download",
+        "name": "StudioLab Pico Expander (Legacy)",
+        "board_url": [
+            "https://github.com/adafruit/circuitpython/pull/11449"
+        ],
+        "board_image": "ide_tudelft_realpicoexpander.jpg",
+        "date_added": "2026-12-21",
+        "family": "rp2350",
+        "bootloader_id": "",
+        "tags": [
+        ],
+        "features": [
+        ],
+        "url_path": "/board/studiolab_picoexpander/",
+        "description": "<p>This historical CircuitPython build ID refers to the StudioLab Pico Expander with 4 MiB of flash. Earlier downloads are in the S3 archive below. The <a href=\"/board/ide_tudelft_realpicoexpander/\">Real Pico Expander</a> page provides firmware for the later 8 MiB hardware revision.</p>"
     },
     {
         "board_id": "sunton_esp32_2424S012",
