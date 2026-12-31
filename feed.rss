@@ -4,7 +4,7 @@
     <title>CircuitPython.org Boards</title>
 <link>https://circuitpython.org/</link>
 <description>A list of CircuitPython and Blinka supported boards</description>
-<lastBuildDate>Thu, 31 Dec 2026 05:05:14 -0500</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 14:56:12 -0500</lastBuildDate>
 
 <item>
     <title>OmniMC Sensor Board</title>
@@ -37303,8 +37303,8 @@ programmed from the host.</p>
     <pubDate>Mon, 17 Jun 2019 00:00:00 GMT</pubDate>
     <guid>https://circuitpython.org/blinka/raspberry_pi_1bplus/</guid>
   </item><item>
-    <title>Pi 1 Model B</title>
-    <link>https://circuitpython.org/blinka/raspberry_pi_1b/</link>
+    <title>Pi 1 Model B Rev 2</title>
+    <link>https://circuitpython.org/blinka/raspberry_pi_1b_rev2/</link>
     <description><![CDATA[  
 <img
   srcset="https://circuitpython.org/assets/images/boards/small/raspberry_pi_1b.jpg 300w,
@@ -37315,11 +37315,11 @@ programmed from the host.</p>
   alt="Image of Board"
   loading="lazy"
 />
-<p>By Raspberry Pi</p> <p>The Model B was the original Raspberry Pi Model B and consisted of two revisions.  In July 2014 It was superseded by the Raspberry Pi 1 Model B+</p>
+<p>By Raspberry Pi</p> <p>Revision 2 of the original Raspberry Pi Model B uses GPIO2 for SDA, GPIO3 for SCL, and GPIO27 on pin 13 of the GPIO header. For the other pinout, see <a href="/blinka/raspberry_pi_1b_rev1/">Model B Rev 1</a>.</p>
 
 <ul>
   <li>Broadcom BCM2835, ARM11 76JZF-S SoC @ 700MHz</li>
-  <li>512MB RAM</li>
+  <li>256 or 512 MB RAM, depending on the production revision</li>
   <li>26-pin GPIO header</li>
   <li>Separate Composite Video Output</li>
   <li>2 USB 2.0 ports</li>
@@ -37333,7 +37333,39 @@ programmed from the host.</p>
     <category>Blinka</category>
     
     <pubDate>Mon, 17 Jun 2019 00:00:00 GMT</pubDate>
-    <guid>https://circuitpython.org/blinka/raspberry_pi_1b/</guid>
+    <guid>https://circuitpython.org/blinka/raspberry_pi_1b_rev2/</guid>
+  </item><item>
+    <title>Pi 1 Model B Rev 1</title>
+    <link>https://circuitpython.org/blinka/raspberry_pi_1b_rev1/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/unknown.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/unknown.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/unknown.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Raspberry Pi</p> <p>Revision 1 of the original Raspberry Pi Model B uses GPIO0 for SDA, GPIO1 for SCL, and GPIO21 on pin 13 of the GPIO header. For the other pinout, see <a href="/blinka/raspberry_pi_1b_rev2/">Model B Rev 2</a>.</p>
+
+<ul>
+  <li>Broadcom BCM2835, ARM11 76JZF-S SoC @ 700MHz</li>
+  <li>256 MB RAM</li>
+  <li>26-pin GPIO header</li>
+  <li>Separate Composite Video Output</li>
+  <li>2 USB 2.0 ports</li>
+  <li>CSI camera port for connecting a Raspberry Pi camera</li>
+  <li>DSI display port for connecting a Raspberry Pi touchscreen display</li>
+  <li>Stereo audio output port</li>
+  <li>Full-size SD port for loading your operating system and storing data</li>
+</ul>
+ ]]></description>
+    
+    <category>Blinka</category>
+    
+    <pubDate>Mon, 17 Jun 2019 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/blinka/raspberry_pi_1b_rev1/</guid>
   </item><item>
     <title>Pi 1 Model A+</title>
     <link>https://circuitpython.org/blinka/raspberry_pi_1aplus/</link>
