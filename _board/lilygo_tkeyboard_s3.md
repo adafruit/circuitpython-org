@@ -19,4 +19,6 @@ features:
 
 The T-Keyboard-S3 is an ESP32-S3 keypad with four keys, four 128×128 LCDs, and four addressable RGB LEDs. It has 16 MB of flash and 8 MB of PSRAM. In CircuitPython, `board.DISPLAY` refers to the first screen.
 
-Photograph by LILYGO, resized and padded for this site. [Source](https://github.com/Xinyuan-LilyGO/T-Keyboard-S3#actual-product-image)
+## Purchase
+
+* [LILYGO on AliExpress](https://www.aliexpress.com/item/3256806135219973.html)

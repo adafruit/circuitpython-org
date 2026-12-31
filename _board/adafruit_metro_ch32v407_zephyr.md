@@ -18,5 +18,3 @@ features:
 The Metro CH32V407 is a USB-C development board with a 200 MHz RISC-V microcontroller, 200 KB of RAM, 4 MB of SPI flash, and Arduino-style headers.
 
 For a board with Adaboot installed, double-tap Reset to open the `ADABOOT` drive, then copy the UF2 for this model.
-
-Photograph of the Rev A prototype during NeoPixel testing, by Mikey Sklar. [Source](https://github.com/adafruit/circuitpython/pull/12110#issuecomment-7823258073)
