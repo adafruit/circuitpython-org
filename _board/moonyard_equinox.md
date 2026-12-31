@@ -9,6 +9,7 @@ board_url:
 board_image: "unknown.jpg"
 date_added: 2026-12-21
 family: rp2350
+downloads_display: false
 features:
   - GPS
   - LoRa/Radio

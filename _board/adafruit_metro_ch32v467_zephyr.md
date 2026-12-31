@@ -9,6 +9,7 @@ board_url:
 board_image: "unknown.jpg"
 date_added: 2026-12-21
 family: zephyr
+downloads_display: false
 download_instructions: "https://github.com/adafruit/zephyr/blob/fa903d117db7af6902c7c7162774360530233c35/boards/adafruit/metro_ch32v4x7/doc/adafruit_metro_ch32v467.rst"
 features:
   - Arduino Shield Compatible
