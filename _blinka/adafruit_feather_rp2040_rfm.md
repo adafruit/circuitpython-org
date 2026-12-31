@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "adafruit_feather_rp2040_rfm"
+platformdetect_ids:
+  - "FEATHER_RFM_U2IF"
 title: "Feather RP2040 RFM9x Board via U2IF Download"
 name: "Feather RP2040 RFM9x via U2IF"
 manufacturer: "Adafruit"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "stm32mp157c_dk2"
+platformdetect_ids:
+  - "STM32MP157C_DK2"
 title: "STM32MP1 Discovery Kit 2 Download"
 name: "STM32MP1 Discovery Kit 2"
 manufacturer: "STMicroelectronics"

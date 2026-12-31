@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "nanopi_neo_air"
+platformdetect_ids:
+  - "NANOPI_NEO_AIR"
 title: "NanoPi NEO Air Download"
 name: "NanoPi NEO Air"
 manufacturer: "FriendlyElec"

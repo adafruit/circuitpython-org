@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "orange_pi_r1"
+platformdetect_ids:
+  - "ORANGE_PI_R1"
 title: "Orange Pi R1 Download"
 name: "Orange Pi R1"
 manufacturer: "Shenzhen Xunlong Software CO.,Limited"

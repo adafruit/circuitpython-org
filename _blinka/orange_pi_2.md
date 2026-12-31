@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "orange_pi_2"
+platformdetect_ids:
+  - "ORANGE_PI_2"
 title: "Orange Pi 2 Download"
 name: "Orange Pi 2"
 manufacturer: "Shenzhen Xunlong Software CO.,Limited"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "raspberry_pi_zerow"
+platformdetect_ids:
+  - "RASPBERRY_PI_ZERO_W"
 title: "Raspberry Pi Zero W Download"
 name: "Zero W"
 manufacturer: "Raspberry Pi"

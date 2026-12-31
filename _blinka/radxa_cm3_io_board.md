@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "radxa_cm3_io_board"
+platformdetect_ids:
+  - "RADXA_CM3"
 title: "Radxa CM3 IO Board Download"
 name: "Radxa CM3 IO Board"
 manufacturer: "Radxa Limited"

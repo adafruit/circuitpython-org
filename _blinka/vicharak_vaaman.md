@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "vicharak_vaaman"
+platformdetect_ids:
+  - "VAAMAN"
 title: "Vicharak Vaaman Download"
 name: "Vicharak Vaaman"
 manufacturer: "Vicharak"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "odroid_c4"
+platformdetect_ids:
+  - "ODROID_C4"
 title: "ODROID C4 Download"
 name: "ODROID C4"
 manufacturer: "Hardkernel co., Ltd."

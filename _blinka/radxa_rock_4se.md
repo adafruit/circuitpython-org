@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "radxa_rock_4se"
+platformdetect_ids:
+  - "ROCK_PI_4_SE"
 title: "Rock 4 SE Download"
 name: "Rock 4 SE"
 manufacturer: "Radxa Limited"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "lemaker_banana_pro"
+platformdetect_ids:
+  - "LEMAKER_BANANA_PRO"
 title: "Banana Pro Download"
 name: "Banana Pro"
 manufacturer: "LeMaker"

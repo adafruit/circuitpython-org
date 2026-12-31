@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "raspberry_pi_2b"
+platformdetect_ids:
+  - "RASPBERRY_PI_2B"
 title: "Raspberry Pi 2 Model B Download"
 name: "Pi 2 Model B"
 manufacturer: "Raspberry Pi"

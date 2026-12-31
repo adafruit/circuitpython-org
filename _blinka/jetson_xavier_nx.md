@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "jetson_xavier_nx"
+platformdetect_ids:
+  - "JETSON_NX"
 title: "Jetson Xavier NX"
 name: "Jetson Xavier NX"
 manufacturer: "NVIDIA"

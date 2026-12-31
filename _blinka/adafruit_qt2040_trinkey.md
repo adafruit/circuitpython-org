@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "adafruit_qt2040_trinkey"
+platformdetect_ids:
+  - "QT2040_TRINKEY_U2IF"
 title: "Trinkey QT2040 via U2IF Download"
 name: "Trinkey QT2040 via U2IF"
 manufacturer: "Adafruit"

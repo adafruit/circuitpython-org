@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "jetson_tx1"
+platformdetect_ids:
+  - "JETSON_TX1"
 title: "Jetson TX1"
 name: "Jetson TX1"
 manufacturer: "NVIDIA"

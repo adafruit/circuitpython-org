@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "walnut_pi_1b"
+platformdetect_ids:
+  - "WALNUT_PI_1B"
 title: "Walnut Pi 1B Download"
 name: "Walnut Pi 1B"
 manufacturer: "Walnut Pi"

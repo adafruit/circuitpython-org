@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "lubancat_i.mx6ull"
+platformdetect_ids:
+  - "LUBANCAT_IMX6ULL"
 title: "LubanCat I.MX6ULL Download"
 name: "LubanCat I.MX6ULL"
 manufacturer: "EmbedFire"

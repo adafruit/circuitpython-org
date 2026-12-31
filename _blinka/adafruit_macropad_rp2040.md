@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "adafruit_macropad_rp2040"
+platformdetect_ids:
+  - "MACROPAD_U2IF"
 title: "MacroPad RP2040 via U2IF Download"
 name: "MacroPad RP2040 via U2IF"
 manufacturer: "Adafruit"

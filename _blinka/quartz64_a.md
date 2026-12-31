@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "quartz64_a"
+platformdetect_ids:
+  - "QUARTZ64_A"
 title: "Quartz64 Model A Download"
 name: "Quartz64 Model A"
 manufacturer: "Pine64"

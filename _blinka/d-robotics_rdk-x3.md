@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "d-robotics_rdk-x3"
+platformdetect_ids:
+  - "RDK_X3"
 title: "D-Robotics RDK-X3 Download"
 name: "D-Robotics RDK-X3"
 manufacturer: "D-Robotics"

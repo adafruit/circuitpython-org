@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "beaglebone_blue"
+platformdetect_ids:
+  - "BEAGLEBONE_BLUE"
 title: "BeagleBone Blue Download"
 name: "BeagleBone Blue"
 manufacturer: "BeagleBoard"

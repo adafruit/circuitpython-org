@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "indiedroid_nova"
+platformdetect_ids:
+  - "INDIEDROID_NOVA"
 title: "INDIEDROID NOVA Download"
 name: "INDIEDROID NOVA"
 manufacturer: "INDIEDROID"

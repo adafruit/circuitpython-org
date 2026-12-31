@@ -1,6 +1,9 @@
 ---
 layout: download
 board_id: "raspberry_pi_cm5io"
+platformdetect_ids:
+  - "RASPBERRY_PI_CM5"
+  - "RASPBERRY_PI_CM5_LITE"
 title: "Raspberry Pi Compute Module 5 IO Board Download"
 name: "Compute Module 5 IO Board"
 manufacturer: "Raspberry Pi"

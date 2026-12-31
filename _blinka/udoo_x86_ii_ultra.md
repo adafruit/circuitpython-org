@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "udoo_x86_ii_ultra"
+platformdetect_ids:
+  - "UDOO_X86"
 title: "X86 II ULTRA Download"
 name: "X86 II ULTRA"
 manufacturer: "UDOO"

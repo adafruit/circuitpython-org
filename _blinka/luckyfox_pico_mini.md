@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "luckyfox_pico_mini"
+platformdetect_ids:
+  - "LUCKFOX_PICO_MINI"
 title: "LuckyFox Pico Mini Download"
 name: "LuckyFox Pico Mini"
 manufacturer: "LuckyFox"

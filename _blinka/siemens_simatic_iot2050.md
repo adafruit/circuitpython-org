@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "siemens_simatic_iot2050"
+platformdetect_ids:
+  - "SIEMENS_SIMATIC_IOT2050_BASIC"
 title: "SIMATIC IOT2050 Download"
 name: "SIMATIC IOT2050"
 manufacturer: "Siemens"

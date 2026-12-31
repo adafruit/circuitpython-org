@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "raspberry_pi_cm4io"
+platformdetect_ids:
+  - "RASPBERRY_PI_CM4"
 title: "Raspberry Pi Compute Module 4 IO Board Download"
 name: "Compute Module 4 IO Board"
 manufacturer: "Raspberry Pi"

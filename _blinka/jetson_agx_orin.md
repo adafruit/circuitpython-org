@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "jetson_agx_orin"
+platformdetect_ids:
+  - "JETSON_ORIN"
 title: "Jetson AGX Orin"
 name: "Jetson AGX Orin"
 manufacturer: "NVIDIA"

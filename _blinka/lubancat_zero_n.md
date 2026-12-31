@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "lubancat_zero_n"
+platformdetect_ids:
+  - "LUBANCAT_ZERO"
 title: "LubanCat Zero N Download"
 name: "LubanCat Zero N"
 manufacturer: "EmbedFire"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "beaglebone_black_industrial"
+platformdetect_ids:
+  - "BEAGLEBONE_BLACK_INDUSTRIAL"
 title: "BeagleBone Black Industrial Download"
 name: "BeagleBone Black Industrial"
 manufacturer: "Element14"

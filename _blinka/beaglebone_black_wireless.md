@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "beaglebone_black_wireless"
+platformdetect_ids:
+  - "BEAGLEBONE_BLACK_WIRELESS"
 title: "BeagleBone Black Wireless Download"
 name: "BeagleBone Black Wireless"
 manufacturer: "BeagleBoard"

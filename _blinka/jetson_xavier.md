@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "jetson_xavier"
+platformdetect_ids:
+  - "JETSON_XAVIER"
 title: "Jetson AGX Xavier Dev Kit"
 name: "Jetson AGX Xavier Dev Kit"
 manufacturer: "NVIDIA"

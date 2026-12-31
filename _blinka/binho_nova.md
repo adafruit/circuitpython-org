@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "binho_nova"
+platformdetect_ids:
+  - "BINHO_NOVA"
 title: "Nova"
 name: "Nova"
 manufacturer: "Binho"

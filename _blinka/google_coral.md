@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "google_coral"
+platformdetect_ids:
+  - "CORAL_EDGE_TPU_DEV"
 title: "Google Coral Dev Board"
 name: "Google Coral Dev Board"
 manufacturer: "Google"

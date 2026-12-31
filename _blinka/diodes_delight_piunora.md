@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "diodes_delight_piunora"
+platformdetect_ids:
+  - "RASPBERRY_PI_CM4"
 title: "Piunora Download"
 name: "Piunora"
 manufacturer: "Diodes Delight"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "raspberry_pi_1a"
+platformdetect_ids:
+  - "RASPBERRY_PI_A"
 title: "Raspberry Pi 1 Model A Download"
 name: "Pi 1 Model A"
 manufacturer: "Raspberry Pi"

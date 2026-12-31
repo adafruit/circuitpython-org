@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "raspberry_pi_cm1"
+platformdetect_ids:
+  - "RASPBERRY_PI_CM1"
 title: "Raspberry Pi Compute Module 1 Download"
 name: "Compute Module 1"
 manufacturer: "Raspberry Pi"

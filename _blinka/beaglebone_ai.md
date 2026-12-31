@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "beaglebone_ai"
+platformdetect_ids:
+  - "BEAGLEBONE_AI"
 title: "BeagleBone AI Download"
 name: "BeagleBone AI"
 manufacturer: "BeagleBoard"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "odyssey_x86j4105"
+platformdetect_ids:
+  - "ODYSSEY_X86J41X5"
 title: "ODYSSEY - X86J4105 Download"
 name: "ODYSSEY - X86J4105"
 manufacturer: "SeeedStudio"

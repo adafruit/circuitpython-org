@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "banana_pi_bpi_m5"
+platformdetect_ids:
+  - "BANANA_PI_M5"
 title: "Banana Pi BPI-M5 Download"
 name: "Banana Pi BPI-M5"
 manufacturer: "SinoVoip"

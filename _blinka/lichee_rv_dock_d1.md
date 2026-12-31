@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "lichee_rv_dock_d1"
+platformdetect_ids:
+  - "LICHEE_RV"
 title: "Lichee RV Dock D1 Download"
 name: "Lichee RV Dock D1"
 manufacturer: "Sipeed"

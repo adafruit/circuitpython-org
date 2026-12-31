@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "orange_pi_zero"
+platformdetect_ids:
+  - "ORANGE_PI_ZERO"
 title: "Orange Pi Zero Download"
 name: "Orange Pi Zero"
 manufacturer: "Shenzhen Xunlong Software CO.,Limited"

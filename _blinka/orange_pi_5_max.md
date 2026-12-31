@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "orange_pi_5_max"
+platformdetect_ids:
+  - "ORANGE_PI_5_MAX"
 title: "Orange Pi 5 Max Download"
 name: "Orange Pi 5 Max"
 manufacturer: "Shenzhen Xunlong Software CO., Limited"

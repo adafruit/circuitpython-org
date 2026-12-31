@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "adafruit_qtpy_rp2040"
+platformdetect_ids:
+  - "QTPY_U2IF"
 title: "QT Py RP2040 via U2IF Download"
 name: "QT Py RP2040 via U2IF"
 manufacturer: "Adafruit"

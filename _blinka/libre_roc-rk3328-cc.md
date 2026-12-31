@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "libre_roc-rk3328-cc"
+platformdetect_ids:
+  - "ROC-RK3328-CC"
 title: "ROC-RK3328-CC (Renegade) Download"
 name: "ROC-RK3328-CC (Renegade)"
 manufacturer: "Libre Computer"
