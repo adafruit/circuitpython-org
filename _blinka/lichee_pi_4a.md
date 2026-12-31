@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "lichee_pi_4a"
+platformdetect_ids:
+  - "LICHEEPI_4A"
 title: "LicheePi 4A Download"
 name: "LicheePi 4A"
 manufacturer: "Sipeed"

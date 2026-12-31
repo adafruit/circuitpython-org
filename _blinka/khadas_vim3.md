@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "khadas_vim3"
+platformdetect_ids:
+  - "KHADAS_VIM3"
 title: "Khadas VIM3 Download"
 name: "Khadas VIM3"
 manufacturer: "Khadas"

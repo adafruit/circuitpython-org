@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "banana_pi_bpi_m2_plus"
+platformdetect_ids:
+  - "BANANA_PI_M2_PLUS"
 title: "Banana Pi BPI-M2+ Download"
 name: "Banana Pi BPI-M2+"
 manufacturer: "SinoVoip"

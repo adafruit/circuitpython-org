@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "radxa_x4"
+platformdetect_ids:
+  - "RADXA_X4_U2IF"
 title: "Rock X4 Download"
 name: "Rock X4"
 manufacturer: "Radxa Limited"

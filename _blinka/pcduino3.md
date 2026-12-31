@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "pcduino3"
+platformdetect_ids:
+  - "PCDUINO3"
 title: "pcDuino3 Download"
 name: "pcDuino3"
 manufacturer: "LinkSprite"

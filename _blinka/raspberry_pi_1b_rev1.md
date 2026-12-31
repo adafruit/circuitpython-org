@@ -1,12 +1,14 @@
 ---
 layout: download
-board_id: "raspberry_pi_1b"
-title: "Raspberry Pi 1 Model B Download"
-name: "Pi 1 Model B"
+board_id: "raspberry_pi_1b_rev1"
+platformdetect_ids:
+  - "RASPBERRY_PI_B_REV1"
+title: "Raspberry Pi 1 Model B Rev 1 Download"
+name: "Pi 1 Model B Rev 1"
 manufacturer: "Raspberry Pi"
 board_url:
- - "https://www.adafruit.com/product/998"
-board_image: "raspberry_pi_1b.jpg"
+ - "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#old-style-revision-codes"
+board_image: "unknown.jpg"
 download_instructions: "https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/installing-circuitpython-on-raspberry-pi"
 downloads_display: true
 blinka: true
@@ -18,10 +20,10 @@ board_usage:
  - Linux
 ---
 
-The Model B was the original Raspberry Pi Model B and consisted of two revisions.  In July 2014 It was superseded by the Raspberry Pi 1 Model B+
+Revision 1 of the original Raspberry Pi Model B uses GPIO0 for SDA, GPIO1 for SCL, and GPIO21 on pin 13 of the GPIO header. For the other pinout, see [Model B Rev 2](/blinka/raspberry_pi_1b_rev2/).
 
 - Broadcom BCM2835, ARM11 76JZF-S SoC @ 700MHz
-- 512MB RAM
+- 256 MB RAM
 - 26-pin GPIO header
 - Separate Composite Video Output
 - 2 USB 2.0 ports

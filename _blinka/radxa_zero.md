@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "radxa_zero"
+platformdetect_ids:
+  - "RADXA_ZERO"
 title: "Radxa Zero Download"
 name: "Radxa Zero"
 manufacturer: "Radxa"

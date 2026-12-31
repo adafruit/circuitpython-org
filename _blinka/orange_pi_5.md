@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "orange_pi_5"
+platformdetect_ids:
+  - "ORANGE_PI_5"
 title: "Orange Pi 5 Download"
 name: "Orange Pi 5"
 manufacturer: "Shenzhen Xunlong Software CO., Limited"

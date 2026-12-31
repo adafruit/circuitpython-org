@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "odroid_n2"
+platformdetect_ids:
+  - "ODROID_N2"
 title: "ODROID N2 Download"
 name: "ODROID N2"
 manufacturer: "Hardkernel co., Ltd."

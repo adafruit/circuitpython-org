@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "orange_pi_3"
+platformdetect_ids:
+  - "ORANGE_PI_3"
 title: "Orange Pi 3 Download"
 name: "Orange Pi 3"
 manufacturer: "Shenzhen Xunlong Software CO.,Limited"

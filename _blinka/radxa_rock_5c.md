@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "radxa_rock_5c"
+platformdetect_ids:
+  - "ROCK_PI_5C"
 title: "Rock 5C Download"
 name: "Rock 5C"
 manufacturer: "Radxa Limited"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "adafruit_itsybitsy_rp2040"
+platformdetect_ids:
+  - "ITSYBITSY_U2IF"
 title: "ItsyBitsy RP2040 via U2IF Download"
 name: "ItsyBitsy RP2040 via U2IF"
 manufacturer: "Adafruit"

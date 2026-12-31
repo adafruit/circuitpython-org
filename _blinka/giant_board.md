@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "giant_board"
+platformdetect_ids:
+  - "GIANT_BOARD"
 title: "Giant Board"
 name: "Giant Board"
 manufacturer: "Groboards"

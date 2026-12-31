@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "olimex_a20_lime2"
+platformdetect_ids:
+  - "OLIMEX_LIME2"
 title: "A20-OLinuXino-LIME2 Download"
 name: "A20-OLinuXino-LIME2"
 manufacturer: "Olimex"

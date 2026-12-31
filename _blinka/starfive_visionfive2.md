@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "starfive_visionfive2"
+platformdetect_ids:
+  - "VISIONFIVE2"
 title: "Starfive VisionFive2 Download"
 name: "Starfive VisionFive2"
 manufacturer: "StarFive"

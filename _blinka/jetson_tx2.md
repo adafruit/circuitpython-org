@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "jetson_tx2"
+platformdetect_ids:
+  - "JETSON_TX2"
 title: "Jetson TX2 Dev Kit"
 name: "Jetson TX2 Dev Kit"
 manufacturer: "NVIDIA"

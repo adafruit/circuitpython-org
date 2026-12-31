@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "radxa_rock_pi_s"
+platformdetect_ids:
+  - "ROCK_PI_S"
 title: "Rock Pi S Download"
 name: "Rock Pi S"
 manufacturer: "Radxa Limited"

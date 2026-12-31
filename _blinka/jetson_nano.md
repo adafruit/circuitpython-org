@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "jetson_nano"
+platformdetect_ids:
+  - "JETSON_NANO"
 title: "Jetson Nano Dev Kit"
 name: "Jetson Nano Dev Kit"
 manufacturer: "NVIDIA"

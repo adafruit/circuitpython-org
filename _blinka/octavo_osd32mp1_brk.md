@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "octavo_osd32mp1_brk"
+platformdetect_ids:
+  - "OSD32MP1_BRK"
 title: "OSD32MP1-RED Download"
 name: "OSD32MP1-RED"
 manufacturer: "Octavo Systems"

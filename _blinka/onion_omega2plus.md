@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "onion_omega2plus"
+platformdetect_ids:
+  - "ONION_OMEGA2"
 title: "Onion Omega2+"
 name: "Onion Omega2+"
 manufacturer: "Onion Corporation"

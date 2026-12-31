@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "sopine_a64"
+platformdetect_ids:
+  - "SOPINE"
 title: "SOPINE A64 Download"
 name: "SOPINE A64"
 manufacturer: "Pine64"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "radxa_rock_3b"
+platformdetect_ids:
+  - "ROCK_3B"
 title: "Rock 3B Download"
 name: "Rock 3B"
 manufacturer: "Radxa Limited"

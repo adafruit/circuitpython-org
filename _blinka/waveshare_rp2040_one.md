@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "waveshare_rp2040_one"
+platformdetect_ids:
+  - "RP2040_ONE_U2IF"
 title: "Waveshare RP2040-One via U2IF Download"
 name: "RP2040-One via U2IF"
 manufacturer: "Waveshare"

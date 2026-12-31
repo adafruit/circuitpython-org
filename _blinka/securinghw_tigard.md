@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "securinghw_tigard"
+platformdetect_ids:
+  - "FTDI_FT2232H"
 title: "Tigard Download"
 name: "Tigard"
 manufacturer: "SecuringHardware.com"

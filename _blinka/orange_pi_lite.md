@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "orange_pi_lite"
+platformdetect_ids:
+  - "ORANGE_PI_LITE"
 title: "Orange Pi Lite Download"
 name: "Orange Pi Lite"
 manufacturer: "Shenzhen Xunlong Software CO.,Limited"

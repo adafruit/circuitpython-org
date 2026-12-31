@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "beaglev_starlight"
+platformdetect_ids:
+  - "BEAGLEV_STARLIGHT"
 title: "BeagleV Starlight Beta Prototype Download"
 name: "BeagleV Starlight Beta Prototype"
 manufacturer: "BeagleV"

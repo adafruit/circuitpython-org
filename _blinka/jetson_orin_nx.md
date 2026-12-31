@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "jetson_orin_nx"
+platformdetect_ids:
+  - "JETSON_ORIN_NX"
 title: "Jetson Orin NX AI Dev Kit Download"
 name: "Jetson Orin NX AI Dev Kit"
 manufacturer: "NVIDIA"

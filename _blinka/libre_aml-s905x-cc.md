@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "libre_aml-s905x-cc"
+platformdetect_ids:
+  - "AML-S905X-CC"
 title: "AML-S905X-CC (Le Potato) Download"
 name: "AML-S905X-CC (Le Potato)"
 manufacturer: "Libre Computer"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "raspberry_pi_5"
+platformdetect_ids:
+  - "RASPBERRY_PI_5"
 title: "Raspberry Pi 5 Download"
 name: "Pi 5"
 manufacturer: "Raspberry Pi"

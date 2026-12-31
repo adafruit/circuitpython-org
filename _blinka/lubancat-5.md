@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "lubancat-5"
+platformdetect_ids:
+  - "LUBANCAT5"
 title: "LubanCat-5 Download"
 name: "LubanCat-5"
 manufacturer: "EmbedFire"

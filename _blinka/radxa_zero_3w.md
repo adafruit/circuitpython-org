@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "radxa_zero_3w"
+platformdetect_ids:
+  - "RADXA_ZERO3"
 title: "Radxa Zero 3W Download"
 name: "Radxa Zero 3W"
 manufacturer: "Radxa"

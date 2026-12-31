@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "nanopi_duo2"
+platformdetect_ids:
+  - "NANOPI_DUO2"
 title: "NanoPi Duo2 Download"
 name: "NanoPi Duo2"
 manufacturer: "FriendlyElec"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "orange_pi_plus_2e"
+platformdetect_ids:
+  - "ORANGE_PI_PLUS_2E"
 title: "Orange Pi Plus 2E Download"
 name: "Orange Pi Plus 2E"
 manufacturer: "Shenzhen Xunlong Software CO.,Limited"

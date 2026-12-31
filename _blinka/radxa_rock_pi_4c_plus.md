@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "radxa_rock_pi_4c_plus"
+platformdetect_ids:
+  - "ROCK_PI_4C+"
 title: "ROCK Pi 4C+ Download"
 name: "ROCK Pi 4C+"
 manufacturer: "Radxa Limited"

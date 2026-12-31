@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "clara_agx_xavier"
+platformdetect_ids:
+  - "CLARA_AGX_XAVIER"
 title: "Clara AGX Xavier Download"
 name: "Clara AGX Xavier"
 manufacturer: "NVIDIA"

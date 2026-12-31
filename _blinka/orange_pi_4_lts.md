@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "orange_pi_4_lts"
+platformdetect_ids:
+  - "ORANGE_PI_4_LTS"
 title: "Orange Pi 4 LTS Download"
 name: "Orange Pi 4 LTS"
 manufacturer: "Shenzhen Xunlong Software CO.,Limited"

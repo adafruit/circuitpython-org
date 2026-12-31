@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "pocketbeagle"
+platformdetect_ids:
+  - "BEAGLEBONE_POCKETBEAGLE"
 title: "PocketBeagle"
 name: "PocketBeagle"
 manufacturer: "BeagleBoard"

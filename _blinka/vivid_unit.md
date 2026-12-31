@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "vivid_unit"
+platformdetect_ids:
+  - "VIVID_UNIT"
 title: "Vivid Unit Download"
 name: "Vivid Unit"
 manufacturer: "UUGear"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "odroid_xu4q"
+platformdetect_ids:
+  - "ODROID_XU4"
 title: "ODROID XU4Q Download"
 name: "ODROID XU4Q"
 manufacturer: "Hardkernel co., Ltd."

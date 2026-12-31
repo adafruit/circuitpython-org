@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "raspberry_pi_500"
+platformdetect_ids:
+  - "RASPBERRY_PI_500"
 title: "Raspberry Pi 500 Desktop Download"
 name: "Pi 500 Desktop"
 manufacturer: "Raspberry Pi"

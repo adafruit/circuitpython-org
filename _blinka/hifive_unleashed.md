@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "hifive_unleashed"
+platformdetect_ids:
+  - "SIFIVE_UNLEASHED"
 title: "Hifive Unleashed"
 name: "Hifive Unleashed"
 manufacturer: "Sifive"

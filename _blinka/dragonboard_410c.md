@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "dragonboard_410c"
+platformdetect_ids:
+  - "DRAGONBOARD_410C"
 title: "Dragonboard 410c Download"
 name: "Dragonboard 410c"
 manufacturer: "Arrow Electronics"

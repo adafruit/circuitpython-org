@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "avnet_iiot_gateway"
+platformdetect_ids:
+  - "RASPBERY_PI_AVNET_IIOT_GW"
 title: "SmartEdge Industrial IOT Gateway Download"
 name: "SmartEdge Industrial IOT Gateway"
 manufacturer: "Avnet, Inc."

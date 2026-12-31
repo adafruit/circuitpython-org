@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "luckyfox_pico_plus"
+platformdetect_ids:
+  - "LUCKFOX_PICO_PLUS"
 title: "LuckyFox Pico Plus Download"
 name: "LuckyFox Pico Plus"
 manufacturer: "LuckyFox"

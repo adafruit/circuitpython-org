@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "odroid_m1"
+platformdetect_ids:
+  - "ODROID_M1"
 title: "ODROID M1 Download"
 name: "ODROID M1"
 manufacturer: "Hardkernel co., Ltd."

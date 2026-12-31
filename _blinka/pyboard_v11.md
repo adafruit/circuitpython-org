@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "pyboard_v11"
+platformdetect_ids:
+  - "PYBOARD"
 title: "Pyboard Download"
 name: "Pyboard"
 manufacturer: "Damien George"

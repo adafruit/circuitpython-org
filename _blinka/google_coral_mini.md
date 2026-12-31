@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "google_coral_mini"
+platformdetect_ids:
+  - "CORAL_EDGE_TPU_DEV_MINI"
 title: "Google Coral Dev Board Mini"
 name: "Google Coral Dev Board Mini"
 manufacturer: "Google"

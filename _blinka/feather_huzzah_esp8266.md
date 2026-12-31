@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "feather_huzzah_esp8266"
+platformdetect_ids:
+  - "FEATHER_HUZZAH"
 title: "Feather HUZZAH ESP8266 Download"
 name: "Feather HUZZAH ESP8266"
 manufacturer: "Adafruit"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "greatfet_one"
+platformdetect_ids:
+  - "GREATFET_ONE"
 title: "GreatFET One Download"
 name: "GreatFET One"
 manufacturer: "Great Scott Gadgets"

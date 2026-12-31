@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "adafruit_kb2040"
+platformdetect_ids:
+  - "KB2040_U2IF"
 title: "Adafruit KB2040 via U2IF Download"
 name: "Adafruit KB2040 via U2IF"
 manufacturer: "Adafruit"

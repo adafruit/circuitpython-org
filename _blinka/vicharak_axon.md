@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "vicharak_axon"
+platformdetect_ids:
+  - "AXON"
 title: "Vicharak Axon Download"
 name: "Vicharak Axon"
 manufacturer: "Vicharak"

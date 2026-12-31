@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "orange_pi_pc_plus"
+platformdetect_ids:
+  - "ORANGE_PI_PC_PLUS"
 title: "Orange Pi PC Plus Download"
 name: "Orange Pi PC Plus"
 manufacturer: "Shenzhen Xunlong Software CO.,Limited"

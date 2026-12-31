@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "milkv_duo"
+platformdetect_ids:
+  - "MILKV_DUO"
 title: "MilkV Duo Download"
 name: "MilkV Duo"
 manufacturer: "Shenzhen MilkV Technology Co., Ltd"

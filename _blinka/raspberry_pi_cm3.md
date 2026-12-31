@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "raspberry_pi_cm3"
+platformdetect_ids:
+  - "RASPBERRY_PI_CM3"
 title: "Raspberry Pi Compute Module 3 Download"
 name: "Compute Module 3"
 manufacturer: "Raspberry Pi"

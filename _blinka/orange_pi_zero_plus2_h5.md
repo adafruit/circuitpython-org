@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "orange_pi_zero_plus2_h5"
+platformdetect_ids:
+  - "ORANGE_PI_ZERO_PLUS_2H5"
 title: "Orange Pi Zero Plus2 (H5 Version) Download"
 name: "Orange Pi Zero Plus2 (H5 Version)"
 manufacturer: "Shenzhen Xunlong Software CO.,Limited"

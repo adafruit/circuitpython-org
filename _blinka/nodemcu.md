@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "nodemcu"
+platformdetect_ids:
+  - "NODEMCU"
 title: "NodeMCU ESP8266 Download"
 name: "NodeMCU ESP8266"
 manufacturer: "NodeMCU"

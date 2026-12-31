@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "jetson_agx_thor"
+platformdetect_ids:
+  - "JETSON_THOR"
 title: "Jetson AGX Thor Dev Kit Download"
 name: "Jetson AGX Thor Dev Kit"
 manufacturer: "NVIDIA"

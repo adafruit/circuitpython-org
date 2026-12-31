@@ -23,6 +23,12 @@ versions of this file, in the following sizes and folder locations:
 
 4. Create a pull request with the file changes.
 
+**Blinka board IDs**
+
+For pages in `_blinka`, set `platformdetect_ids` to the board ID values returned by PlatformDetect.
+List multiple IDs when a page covers multiple hardware variants or connection modes.
+Keep `board_id` equal to the filename stem.
+
 **To test your changes locally:**
 
 1. You need "ruby" and "ruby-bundler" installed locally.  These instructions

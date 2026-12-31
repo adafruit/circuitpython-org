@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "beaglebone_green_wireless"
+platformdetect_ids:
+  - "BEAGLEBONE_GREEN_WIRELESS"
 title: "BeagleBone Green Wireless Download"
 name: "BeagleBone Green Wireless"
 manufacturer: "SeeedStudio"

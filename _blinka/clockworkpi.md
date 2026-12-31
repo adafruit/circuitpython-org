@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "clockworkpi"
+platformdetect_ids:
+  - "CLOCKWORK_CPI3"
 title: "ClockworkPi Download"
 name: "ClockworkPi"
 manufacturer: "Clockwork Tech LLC"

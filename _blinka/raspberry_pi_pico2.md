@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "raspberry_pi_pico2"
+platformdetect_ids:
+  - "RASPBERRY_PI_PICO_2"
 title: "Pico 2 Download"
 name: "Pico 2"
 manufacturer: "Raspberry Pi"

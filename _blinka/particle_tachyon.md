@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "particle_tachyon"
+platformdetect_ids:
+  - "PARTICLE_TACHYON"
 title: "Particle Tachyon Download"
 name: "Particle Tachyon"
 manufacturer: "Particle"

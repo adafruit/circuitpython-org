@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "pine64"
+platformdetect_ids:
+  - "PINE64"
 title: "Pine A64+ Download"
 name: "Pine A64+"
 manufacturer: "Pine64"

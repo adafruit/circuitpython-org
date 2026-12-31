@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "nanopi_neo_h3"
+platformdetect_ids:
+  - "NANOPI_NEO"
 title: "NanoPi NEO Download"
 name: "NanoPi NEO"
 manufacturer: "FriendlyElec"

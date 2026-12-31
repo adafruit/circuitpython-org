@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "adafruit_feather_rp2040_thinkink"
+platformdetect_ids:
+  - "FEATHER_EPD_U2IF"
 title: "Feather RP2040 ThinkInk via U2IF Download"
 name: "Feather RP2040 ThinkInk via U2IF"
 manufacturer: "Adafruit"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "raspberry_pi_3aplus"
+platformdetect_ids:
+  - "RASPBERRY_PI_3A_PLUS"
 title: "Raspberry Pi 3 Model A+ Download"
 name: "Pi 3 Model A+"
 manufacturer: "Raspberry Pi"

@@ -1,6 +1,8 @@
 ---
 layout: download
 board_id: "beaglebone_green_gateway"
+platformdetect_ids:
+  - "BEAGLEBONE_GREEN_GATEWAY"
 title: "BeagleBone Green Gateway Download"
 name: "BeagleBone Green Gateway"
 manufacturer: "SeeedStudio"
