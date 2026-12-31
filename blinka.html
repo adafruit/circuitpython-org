@@ -4,6 +4,13 @@ title: Blinka
 permalink: /blinka
 ---
 
+{% assign blinka_page_ids = '' | split: '' %}
+{% for entry in site.data.blinka_boards %}
+  {% assign entry_page_ids = entry.pages | map: 'board_id' %}
+  {% assign blinka_page_ids = blinka_page_ids | concat: entry_page_ids %}
+{% endfor %}
+{% assign visible_boards = site.blinka | where_exp: 'board', 'blinka_page_ids contains board.board_id and board.downloads_display != false' %}
+
 <div id="downloads-page">
   <h1>Blinka</h1>
   <p>
@@ -54,26 +61,13 @@ permalink: /blinka
     </div>
   </div>
   <div class="download-count">
-      {% comment %}
-        Display the total number of boards.
-      {% endcomment %}
-      {% assign board_count = 0 %}
-      {% for board in site.blinka %}
-        {% if board.downloads_display == false %}
-          {% continue %}
-        {% endif %}
-        {% assign board_count = board_count | plus: 1 %}
-      {% endfor %}
-      Displaying <span id="board_count">{{ board_count }}</span> boards.
+      Displaying <span id="board_count">{{ visible_boards.size }}</span> boards.
   </div>
   <div class="downloads-section">
       {% comment %}
         Display the boards. If an image is missing, it is replaced with unknown.jpg.
       {% endcomment %}
-      {% for board in site.blinka %}
-      {% if board.downloads_display == false %}
-        {% continue %}
-      {% endif %}
+      {% for board in visible_boards %}
       {% assign board_path = "/assets/images/boards/small/" | append: board.board_image %}
       {% assign board_image = 'unknown.jpg' %}
       {% for static_file in site.static_files %}
