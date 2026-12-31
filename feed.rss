@@ -4,9 +4,231 @@
     <title>CircuitPython.org Boards</title>
 <link>https://circuitpython.org/</link>
 <description>A list of CircuitPython and Blinka supported boards</description>
-<lastBuildDate>Thu, 31 Dec 2026 17:31:29 -0500</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 18:06:18 -0500</lastBuildDate>
 
 <item>
+    <title>Repka Pi 4 H6</title>
+    <link>https://circuitpython.org/blinka/repka_pi_4_h6/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/repka_pi_4_h6.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/repka_pi_4_h6.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/repka_pi_4_h6.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By NPO Intellect</p> <p>The Repka Pi 4 Optimal runs Linux on an Allwinner H6 with 2 GB of DDR3 RAM. It has a microSD slot, optional eMMC, a 40-pin GPIO header, and a PCIe 2.0 x1 connection. It also has one USB 3.0 port and three USB 2.0 ports. <a href="https://repka-pi.com/docs/15">Board documentation</a></p>
+
+<h2 id="purchase">Purchase</h2>
+
+<ul>
+  <li><a href="https://repka-pi.ru/product/75">Repka Pi</a></li>
+</ul>
+ ]]></description>
+    
+    <category>Blinka</category>
+    
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/blinka/repka_pi_4_h6/</guid>
+  </item><item>
+    <title>Repka Pi 3 H5</title>
+    <link>https://circuitpython.org/blinka/repka_pi_3_h5/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/repka_pi_3_h5.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/repka_pi_3_h5.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/repka_pi_3_h5.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By NPO Intellect</p> <p>The Repka Pi 3 runs Linux on an Allwinner H5. It has 1 or 2 GB of DDR3 RAM, a microSD slot, four USB 2.0 ports, and a 40-pin GPIO header. Bluetooth is available on revision 1.4 and later. The photo shows revision 1.6. <a href="https://repka-pi.com/docs/14">Board documentation</a></p>
+
+<h2 id="purchase">Purchase</h2>
+
+<ul>
+  <li><a href="https://repka-pi.ru/product/31">Repka Pi</a></li>
+</ul>
+ ]]></description>
+    
+    <category>Blinka</category>
+    
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/blinka/repka_pi_3_h5/</guid>
+  </item><item>
+    <title>Raspberry Pi Compute Module 4S</title>
+    <link>https://circuitpython.org/blinka/raspberry_pi_cm4s/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/raspberry_pi_cm4s.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/raspberry_pi_cm4s.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/raspberry_pi_cm4s.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Raspberry Pi</p> <p>The Raspberry Pi Compute Module 4S puts the BCM2711 processor from the Raspberry Pi 4 in the SODIMM form factor of the Compute Module 3. It comes with 1 to 8 GB of RAM and optional eMMC storage. Use a compatible carrier board to access the module’s GPIO, USB, and video interfaces. Blinka runs on Linux on the module.</p>
+
+<h2 id="purchase">Purchase</h2>
+
+<ul>
+  <li><a href="https://www.raspberrypi.com/products/compute-module-4s/">Raspberry Pi</a></li>
+</ul>
+ ]]></description>
+    
+    <category>Blinka</category>
+    
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/blinka/raspberry_pi_cm4s/</guid>
+  </item><item>
+    <title>Phyx TESS</title>
+    <link>https://circuitpython.org/blinka/phyx_tess/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/phyx_tess.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/phyx_tess.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/phyx_tess.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Phyx</p> <p>The Phyx TESS is a Feather-format Linux board based on the Allwinner T113-S3. It has two Arm Cortex-A7 cores, 128 MB of DDR3 RAM, and a microSD slot. An ESP32-C3 on the board provides wireless hardware. <a href="https://github.com/phyx-be/TESS">Hardware and Linux images</a></p>
+ ]]></description>
+    
+    <category>Blinka</category>
+    
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/blinka/phyx_tess/</guid>
+  </item><item>
+    <title>Adafruit MCP2222 Breakout</title>
+    <link>https://circuitpython.org/blinka/mcp2222/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/mcp2222.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/mcp2222.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/mcp2222.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By Adafruit</p> <p>The Adafruit MCP2222 Breakout gives a USB host access to GPIO, I²C, and SPI through Blinka. Plug it into the host over USB-C and attach I²C devices through the STEMMA QT connector or the breakout pins. The MCP2222 also provides a UART interface accessible through PySerial.</p>
+
+<h2 id="purchase">Purchase</h2>
+
+<ul>
+  <li><a href="https://www.adafruit.com/product/6559">Adafruit</a></li>
+</ul>
+ ]]></description>
+    
+    <category>Blinka</category>
+    
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/blinka/mcp2222/</guid>
+  </item><item>
+    <title>LubanCat STM32MP157</title>
+    <link>https://circuitpython.org/blinka/lubancat_stm32mp157/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/lubancat_stm32mp157.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/lubancat_stm32mp157.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/lubancat_stm32mp157.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By EmbedFire</p> <p>EmbedFire’s LubanCat STM32MP157 boards run Linux on the STMicroelectronics STM32MP157 processor. The EBFMP157 S1 Pro pictured here has 1 GB of DDR3L RAM, 8 GB of eMMC, and an Ethernet port.</p>
+
+<h2 id="purchase">Purchase</h2>
+
+<ul>
+  <li><a href="https://detail.tmall.com/item.htm?id=603861416510">EmbedFire on Tmall</a></li>
+</ul>
+ ]]></description>
+    
+    <category>Blinka</category>
+    
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/blinka/lubancat_stm32mp157/</guid>
+  </item><item>
+    <title>BeaglePlay</title>
+    <link>https://circuitpython.org/blinka/beagleplay/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/beagleplay.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/beagleplay.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/beagleplay.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By BeagleBoard</p> <p>BeaglePlay runs Linux on a Texas Instruments AM625 with four Arm Cortex-A53 cores. It has 2 GB of RAM, 16 GB of eMMC, and a microSD slot. It includes Qwiic, Grove, and mikroBUS connectors alongside Gigabit Ethernet, HDMI, and wireless networking. <a href="https://docs.beagleboard.org/boards/beagleplay/">Board documentation</a></p>
+
+<h2 id="purchase">Purchase</h2>
+
+<ul>
+  <li><a href="https://www.beagleboard.org/boards/beagleplay">BeagleBoard</a></li>
+</ul>
+ ]]></description>
+    
+    <category>Blinka</category>
+    
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/blinka/beagleplay/</guid>
+  </item><item>
+    <title>Seeed Studio BeagleBone Green</title>
+    <link>https://circuitpython.org/blinka/beaglebone_green/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/beaglebone_green.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/beaglebone_green.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/beaglebone_green.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By SeeedStudio</p> <p>The BeagleBone Green is a Linux single-board computer with a Texas Instruments AM3358 processor, 512 MB of DDR3L RAM, and 4 GB of eMMC. It combines BeagleBone expansion headers and wired Ethernet with two Grove connectors, one for I²C and one for UART.</p>
+
+<h2 id="purchase">Purchase</h2>
+
+<ul>
+  <li><a href="https://www.seeedstudio.com/Seeed-Studio-BeagleBone-Green.html">Seeed Studio</a></li>
+</ul>
+ ]]></description>
+    
+    <category>Blinka</category>
+    
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/blinka/beaglebone_green/</guid>
+  </item><item>
+    <title>Banana Pi BPI-AI2H</title>
+    <link>https://circuitpython.org/blinka/banana_pi_bpi_ai2h/</link>
+    <description><![CDATA[  
+<img
+  srcset="https://circuitpython.org/assets/images/boards/small/banana_pi_bpi_ai2h.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/banana_pi_bpi_ai2h.jpg 800w"
+  sizes="(max-width: 300px) 300px,
+            800px"
+  src="https://circuitpython.org/assets/images/boards/large/banana_pi_bpi_ai2h.jpg"
+  alt="Image of Board"
+  loading="lazy"
+/>
+<p>By SinoVoip</p> <p>The BPI-AI2H is a Linux system-on-module based on the Renesas RZ/V2H with four Arm Cortex-A55 cores, 16 GB LPDDR4X, and 32 GB eMMC. Its carrier board provides a 40-pin GPIO header, Gigabit Ethernet, and USB 3.0. The photo shows the system-on-module.</p>
+ ]]></description>
+    
+    <category>Blinka</category>
+    
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <guid>https://circuitpython.org/blinka/banana_pi_bpi_ai2h/</guid>
+  </item><item>
     <title>OmniMC Sensor Board</title>
     <link>https://circuitpython.org/board/omnimc_sensor_board/</link>
     <description><![CDATA[  
@@ -4684,7 +4906,7 @@ Orange Pi 5 Pro is compact, measuring only 89mmX56mmX1.6mm, and powerful enough 
     <pubDate>Sat, 07 Jun 2025 00:00:00 GMT</pubDate>
     <guid>https://circuitpython.org/board/orpheus_pico/</guid>
   </item><item>
-    <title>Banana Pi BPI-AI2H with BPI-AI2N Carrier</title>
+    <title>Banana Pi BPI-AI2N</title>
     <link>https://circuitpython.org/blinka/banana_pi_bpi_ai2h_ai2n/</link>
     <description><![CDATA[  
 <img
@@ -37603,11 +37825,11 @@ programmed from the host.</p>
     <link>https://circuitpython.org/blinka/raspberry_pi_1b_rev1/</link>
     <description><![CDATA[  
 <img
-  srcset="https://circuitpython.org/assets/images/boards/small/unknown.jpg 300w,
-             https://circuitpython.org/assets/images/boards/large/unknown.jpg 800w"
+  srcset="https://circuitpython.org/assets/images/boards/small/raspberry_pi_1b_rev1.jpg 300w,
+             https://circuitpython.org/assets/images/boards/large/raspberry_pi_1b_rev1.jpg 800w"
   sizes="(max-width: 300px) 300px,
             800px"
-  src="https://circuitpython.org/assets/images/boards/large/unknown.jpg"
+  src="https://circuitpython.org/assets/images/boards/large/raspberry_pi_1b_rev1.jpg"
   alt="Image of Board"
   loading="lazy"
 />
