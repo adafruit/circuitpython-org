@@ -4,6 +4,40 @@ title: Blinka
 permalink: /blinka
 ---
 
+{% assign supported_ids = site.data.blinka_boards | map: 'id' %}
+{% assign matched_ids = '' | split: '' %}
+{% assign visible_boards = '' | split: '' %}
+{% for board in site.blinka %}
+  {% if board.board_id == 'unknown' %}
+    {% continue %}
+  {% endif %}
+  {% assign detection_ids = board.platformdetect_ids %}
+  {% if detection_ids == nil %}
+    {% assign detection_ids = '' | split: '' | push: board.board_id %}
+  {% endif %}
+  {% assign matched = false %}
+  {% for detection_id in detection_ids %}
+    {% assign detected_id = detection_id | downcase %}
+    {% if supported_ids contains detected_id %}
+      {% assign matched_ids = matched_ids | push: detected_id %}
+      {% assign matched = true %}
+    {% endif %}
+  {% endfor %}
+  {% comment %}A hidden page still covers its IDs so they do not show as unknown.{% endcomment %}
+  {% if matched and board.downloads_display != false %}
+    {% assign visible_boards = visible_boards | push: board %}
+  {% endif %}
+{% endfor %}
+
+{% assign unknown_board = site.blinka | where: 'board_id', 'unknown' | first %}
+{% assign unmatched_ids = '' | split: '' %}
+{% for supported_id in supported_ids %}
+  {% unless matched_ids contains supported_id %}
+    {% assign unmatched_ids = unmatched_ids | push: supported_id %}
+  {% endunless %}
+{% endfor %}
+{% assign display_boards = visible_boards | concat: unmatched_ids %}
+
 <div id="downloads-page">
   <h1>Blinka</h1>
   <p>
@@ -54,49 +88,49 @@ permalink: /blinka
     </div>
   </div>
   <div class="download-count">
-      {% comment %}
-        Display the total number of boards.
-      {% endcomment %}
-      {% assign board_count = 0 %}
-      {% for board in site.blinka %}
-        {% if board.downloads_display == false %}
-          {% continue %}
-        {% endif %}
-        {% assign board_count = board_count | plus: 1 %}
-      {% endfor %}
-      Displaying <span id="board_count">{{ board_count }}</span> boards.
+      Displaying <span id="board_count">{{ display_boards.size }}</span> boards.
   </div>
   <div class="downloads-section">
       {% comment %}
         Display the boards. If an image is missing, it is replaced with unknown.jpg.
       {% endcomment %}
-      {% for board in site.blinka %}
-      {% if board.downloads_display == false %}
-        {% continue %}
+      {% for board in display_boards %}
+      {% if board.board_id %}
+        {% assign info = board %}
+        {% assign card_id = board.board_id %}
+        {% assign card_name = board.name %}
+        {% assign download_url = board.url | relative_url %}
+      {% else %}
+        {% assign info = unknown_board %}
+        {% assign card_id = board %}
+        {% assign card_name = board %}
+        {% assign encoded_id = card_id | url_encode %}
+        {% assign download_url = info.url | relative_url | append: '?unknown_id=' | append: encoded_id %}
       {% endif %}
-      {% assign board_path = "/assets/images/boards/small/" | append: board.board_image %}
+      {% assign board_path = "/assets/images/boards/small/" | append: info.board_image %}
       {% assign board_image = 'unknown.jpg' %}
       {% for static_file in site.static_files %}
         {% if static_file.path == board_path %}
-          {% assign board_image = board.board_image %}
+          {% assign board_image = info.board_image %}
           {% break %}
         {% endif %}
       {% endfor %}
-        <div class="download" data-id="{{ board.board_id }}"
-                              data-name="{{ board.name }}"
+        <div class="download" data-id="{{ card_id | escape }}"
+                              data-name="{{ card_name | escape }}"
                               data-downloads="0"
-                              data-manufacturer="{{ board.manufacturer }}"
+                              data-manufacturer="{{ info.manufacturer }}"
                               data-mcufamily="{{ info.family }}"
-                              data-features="{{ board.features | join: ','}}"
-                              data-date="{{ board.date_added }}">
-          <a href="{{ board.url | relative_url }}">
+                              data-features="{{ info.features | join: ','}}"
+                              data-tags="{{ info.tags | join: ',' }}"
+                              data-date="{{ info.date_added }}">
+          <a href="{{ download_url }}">
             <div>
               <div class="img-responsive-4by3">
                 {% include downloads/board_image.html board_image=board_image %}
               </div>
               <div class="details">
-                <h3>{{ board.name }}</h3>
-                By {{ board.manufacturer }}
+                <h3>{{ card_name | escape }}</h3>
+                By {{ info.manufacturer }}
               </div>
             </div>
           </a>

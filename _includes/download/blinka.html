@@ -26,10 +26,18 @@
     </span>
   </p>
   {% endif %}
-  {% if page.board_usage %}
+  {% assign board_usage = page.board_usage %}
+  {% for entry in site.data.blinka_boards %}
+    {% assign board_data = entry.pages | where: 'board_id', page.board_id | first %}
+    {% if board_data %}
+      {% assign board_usage = board_data.board_usage %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+  {% if board_usage and board_usage != empty %}
   <p>Board Usage Options:
     <span class="features-list">
-    {% for usage in page.board_usage %}
+    {% for usage in board_usage %}
       {%- if usage == "Linux" %}
         <a class="library-link" href="https://learn.adafruit.com/adding-a-single-board-computer-to-blinka/types-of-boards#linux-single-board-computers-3216284">Linux Single Board Computer</a>
       {%- elsif usage == "Attached" %}
