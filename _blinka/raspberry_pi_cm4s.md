@@ -21,4 +21,6 @@ board_usage:
 
 The Raspberry Pi Compute Module 4S puts the BCM2711 processor from the Raspberry Pi 4 in the SODIMM form factor of the Compute Module 3. It comes with 1 to 8 GB of RAM and optional eMMC storage. Use a compatible carrier board to access the module’s GPIO, USB, and video interfaces. Blinka runs on Linux on the module.
 
-Photograph from Raspberry Pi’s documentation, resized and padded. [Source](https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/compute-module/images/cm4s.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+## Purchase
+
+* [Raspberry Pi](https://www.raspberrypi.com/products/compute-module-4s/)

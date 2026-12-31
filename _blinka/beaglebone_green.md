@@ -21,4 +21,6 @@ board_usage:
 
 The BeagleBone Green is a Linux single-board computer with a Texas Instruments AM3358 processor, 512 MB of DDR3L RAM, and 4 GB of eMMC. It combines BeagleBone expansion headers and wired Ethernet with two Grove connectors, one for I²C and one for UART.
 
-Photograph by Seeed Studio, resized and padded. [Source](https://wiki.seeedstudio.com/BeagleBone_Green/) · [CC BY-SA 4.0](https://wiki.seeedstudio.com/License/)
+## Purchase
+
+* [Seeed Studio](https://www.seeedstudio.com/Seeed-Studio-BeagleBone-Green.html)

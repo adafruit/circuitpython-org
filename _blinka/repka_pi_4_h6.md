@@ -26,4 +26,6 @@ board_usage:
 
 The Repka Pi 4 Optimal runs Linux on an Allwinner H6 with 2 GB of DDR3 RAM. It has a microSD slot, optional eMMC, a 40-pin GPIO header, and a PCIe 2.0 x1 connection. It also has one USB 3.0 port and three USB 2.0 ports. [Board documentation](https://repka-pi.com/docs/15)
 
-Product photograph from Repka Pi, resized and padded. [Source](https://repka-pi.com/catalog/view/theme/repka/image/home/repka-pi-4-optimal_up-view.webp)
+## Purchase
+
+* [Repka Pi](https://repka-pi.ru/product/75)

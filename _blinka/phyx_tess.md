@@ -20,5 +20,3 @@ board_usage:
 ---
 
 The Phyx TESS is a Feather-format Linux board based on the Allwinner T113-S3. It has two Arm Cortex-A7 cores, 128 MB of DDR3 RAM, and a microSD slot. An ESP32-C3 on the board provides wireless hardware. [Hardware and Linux images](https://github.com/phyx-be/TESS)
-
-Photograph from Phyx, resized and padded. [Source](https://www.phyx.be/tess.jpg)

@@ -22,5 +22,3 @@ board_usage:
 ---
 
 The BPI-AI2H is a Linux system-on-module based on the Renesas RZ/V2H with four Arm Cortex-A55 cores, 16 GB LPDDR4X, and 32 GB eMMC. Its carrier board provides a 40-pin GPIO header, Gigabit Ethernet, and USB 3.0. The photo shows the system-on-module.
-
-Annotated photograph from Banana Pi, resized and padded. [Source](https://docs.banana-pi.org/bpi-ai2h/bpi-ai2h_core_interface1.jpg)

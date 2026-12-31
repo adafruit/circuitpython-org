@@ -21,4 +21,6 @@ board_usage:
 
 EmbedFire’s LubanCat STM32MP157 boards run Linux on the STMicroelectronics STM32MP157 processor. The EBFMP157 S1 Pro pictured here has 1 GB of DDR3L RAM, 8 GB of eMMC, and an Ethernet port.
 
-Photograph from EmbedFire, resized and padded. [Source](https://github.com/Embedfire-ST/ebf_mp157_hardware/blob/HEAD/documentation/board/media/stm32mp1001.jpg)
+## Purchase
+
+* [EmbedFire on Tmall](https://detail.tmall.com/item.htm?id=603861416510)
