@@ -1,0 +1,92 @@
+name: Update Blinka Board Data
+
+on:
+  schedule:
+    - cron: '37 10 * * *'
+  workflow_dispatch:
+
+concurrency: update-blinka-board-data
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  update:
+    if: github.repository == 'adafruit/circuitpython-org'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+
+    steps:
+      - name: Find the latest stable Blinka release
+        id: release
+        run: |
+          tag="$(curl --fail --silent --show-error --max-time 30 \
+            https://api.github.com/repos/adafruit/Adafruit_Blinka/releases/latest \
+            | jq --exit-status --raw-output '.tag_name | select(type == "string" and length > 0)')"
+          printf 'tag=%s\n' "$tag" >> "$GITHUB_OUTPUT"
+          printf 'Using Blinka release %s\n' "$tag" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Check out Blinka
+        uses: actions/checkout@v6
+        with:
+          repository: adafruit/Adafruit_Blinka
+          ref: refs/tags/${{ steps.release.outputs.tag }}
+          path: blinka
+          persist-credentials: false
+
+      - name: Check whether the release includes the board data generator
+        id: generator
+        run: |
+          if [[ -f blinka/scripts/check_website_boards.py ]]; then
+            echo 'available=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'This release predates the board data generator. Skipping the website update.' \
+              | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Check out circuitpython.org
+        if: steps.generator.outputs.available == 'true'
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          path: website
+          sparse-checkout: |
+            _blinka
+            _data
+          persist-credentials: false
+
+      - name: Set up Python
+        if: steps.generator.outputs.available == 'true'
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.10'
+
+      - name: Generate Blinka website board data
+        if: steps.generator.outputs.available == 'true'
+        run: |
+          # Resolve the board constants using the release's minimum PlatformDetect version.
+          version=$(sed -n 's/.*"Adafruit-PlatformDetect>=\([^"]*\)".*/\1/p' blinka/setup.py)
+          test -n "$version"
+          python -m pip install "Adafruit-PlatformDetect==$version" PyYAML
+          python blinka/scripts/check_website_boards.py website \
+            --imports blinka/src/board_imports.json \
+            --output website/_data/blinka_boards.json | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Open or update the Blinka board data PR
+        if: steps.generator.outputs.available == 'true'
+        uses: peter-evans/create-pull-request@v8
+        with:
+          path: website
+          base: main
+          branch: automation/update-blinka-board-data
+          add-paths: _data/blinka_boards.json
+          delete-branch: true
+          commit-message: Update Blinka website board data
+          title: Update Blinka website board data
+          body: |
+            Update the supported Blinka board IDs, matching website pages, and board usage.
+
+            Generated from [Blinka ${{ steps.release.outputs.tag }}](https://github.com/adafruit/Adafruit_Blinka/releases/tag/${{ steps.release.outputs.tag }}).
