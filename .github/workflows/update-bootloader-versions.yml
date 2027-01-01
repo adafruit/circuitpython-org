@@ -1,0 +1,63 @@
+name: Update Bootloader Versions
+
+on:
+  schedule:
+    - cron: '23 10 * * *'
+  workflow_dispatch:
+
+concurrency: update-bootloader-versions
+
+jobs:
+  update:
+    if: github.repository == 'adafruit/circuitpython-org'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Check latest bootloader releases
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.request import urlopen
+
+          path = Path("_data/bootloaders.json")
+          data = json.loads(path.read_text(encoding="utf-8"))
+          changed = False
+
+          for release in data["bootloader_releases"].values():
+              repository = release["repository"]
+              with urlopen(f"https://api.github.com/repos/{repository}/releases/latest", timeout=30) as response:
+                  version = json.load(response)["tag_name"]
+
+              if not isinstance(version, str) or not version.strip():
+                  raise ValueError(f"Invalid release tag for {repository}")
+
+              if version != release["version"]:
+                  print(f"{repository}: {release['version']} -> {version}")
+                  release["version"] = version
+                  changed = True
+
+          if changed:
+              path.write_text(json.dumps(data, indent=4) + "\n", encoding="utf-8")
+          else:
+              print("Bootloader versions are up to date.")
+          PY
+
+      - name: Open or update the bootloader versions PR
+        uses: peter-evans/create-pull-request@v8
+        with:
+          base: main
+          branch: automation/update-bootloader-versions
+          add-paths: _data/bootloaders.json
+          delete-branch: true
+          commit-message: Update bootloader versions
+          title: Update bootloader versions
+          body: Update the versions in `_data/bootloaders.json` to match the latest stable bootloader releases.
